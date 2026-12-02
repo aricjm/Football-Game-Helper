@@ -22,7 +22,7 @@
         </div>
       </header>
 
-      <section class="intro">
+      <!-- <section class="intro">
         <div>
           <p class="eyebrow"><span class="eyebrow-line"></span> THE PLAYER DATABASE</p>
           <h1>Every era.<br><span>Every great.</span></h1>
@@ -34,9 +34,9 @@
           <span class="mark-cross">+</span>
           <span class="mark-label">EST. 1960</span>
         </div>
-      </section>
+      </section> -->
 
-      <section class="stats-row" aria-label="Player totals">
+      <!-- <section class="stats-row" aria-label="Player totals">
         <div class="stat-card">
           <span class="stat-label">PLAYERS IN VIEW</span>
           <strong id="visible-count">—</strong>
@@ -52,7 +52,7 @@
           <strong id="team-count">—</strong>
           <span class="stat-foot">in your collection</span>
         </div>
-      </section>
+      </section> -->
 
       <section class="filter-panel" aria-label="Player filters">
         <div class="filter-heading">
@@ -60,7 +60,9 @@
             <p class="section-kicker">REFINE YOUR SEARCH</p>
             <h2>Find your player</h2>
           </div>
-          <button class="text-button" id="clear-filters" type="button">Clear filters <span aria-hidden="true">↗</span></button>
+          <button class="button button-quiet button-small clear-filters-button" id="clear-filters" type="button">
+            <span aria-hidden="true">×</span> Clear all filters
+          </button>
         </div>
 
         <div class="filter-grid">
@@ -73,13 +75,15 @@
             <div class="choice-list" id="era-filters"></div>
           </div>
           <div class="filter-group team-group">
-            <label class="filter-label" for="team-filter">TEAM <span class="filter-hint">TYPE TO JUMP</span></label>
-            <div class="team-input-wrap">
-              <span class="search-icon" aria-hidden="true">⌕</span>
-              <input id="team-filter" type="search" list="team-options" placeholder="All teams" autocomplete="off">
-              <datalist id="team-options"></datalist>
-              <button class="team-clear" id="clear-team" type="button" aria-label="Clear team filter" hidden>×</button>
+            <div class="team-filter-heading">
+              <span class="filter-label">TEAM</span>
+              <!-- <div class="team-filter-actions" aria-label="Select team filters">
+                <button class="team-action" id="select-all-teams" type="button">All</button>
+                <span aria-hidden="true">/</span>
+                <button class="team-action" id="clear-all-teams" type="button">None</button>
+              </div> -->
             </div>
+            <div class="choice-list team-list" id="team-filters"></div>
           </div>
           <div class="filter-group search-group">
             <label class="filter-label" for="player-search">SEARCH</label>
@@ -140,24 +144,30 @@
           <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button>
         </div>
         <div class="form-grid">
-          <label>Position
-            <select name="POS" required></select>
-          </label>
-          <label>Year
-            <input name="YEAR" type="number" min="1900" max="2099" required>
-          </label>
-          <label class="form-wide">Player
+          <fieldset class="radio-fieldset">
+            <legend>Position</legend>
+            <div class="radio-choice-list position-radio-list" id="position-radio-options"></div>
+          </fieldset>
+          <fieldset class="radio-fieldset">
+            <legend>Era</legend>
+            <div class="radio-choice-list era-radio-list" id="era-radio-options"></div>
+          </fieldset>
+          <fieldset class="radio-fieldset form-wide">
+            <legend>Year</legend>
+            <div class="radio-choice-list year-radio-list" id="year-radio-options"></div>
+            <p class="year-hint" id="year-radio-hint">Choose an era to see its years.</p>
+          </fieldset>
+          <label class="form-wide player-name-field">Player
             <input name="PLAYER" type="text" maxlength="80" placeholder="Player name" required>
           </label>
-          <label>Rating
-            <input name="RT" type="number" min="0" max="100" required>
-          </label>
-          <label>Era
-            <select name="ERA" required></select>
-          </label>
-          <label class="form-wide">Team
-            <input name="TEAM" type="text" maxlength="50" placeholder="Team name" required>
-          </label>
+          <fieldset class="radio-fieldset form-wide">
+            <legend>Rating</legend>
+            <div class="radio-choice-list rating-radio-list" id="rating-radio-options"></div>
+          </fieldset>
+          <fieldset class="radio-fieldset form-wide">
+            <legend>Team</legend>
+            <div class="radio-choice-list team-radio-list" id="team-radio-options"></div>
+          </fieldset>
         </div>
         <div class="modal-actions">
           <button class="button button-quiet" type="button" data-close-dialog>Cancel</button>

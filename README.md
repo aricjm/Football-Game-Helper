@@ -11,6 +11,8 @@ A responsive, dark-mode player roster. The app automatically loads the shared ro
 
 No Netlify function, server, master key, or passcode is needed. The public bin ID is in `app.js`; it is not a secret.
 
+Position, era, and NFL-logo team filters are multi-select toggles; use the Team **All / None** controls for quick selection, or **Clear filters** to reset every filter. Team filters use NFL franchise logos from ESPN's public image CDN. If a logo cannot load, the button displays a short team abbreviation instead.
+
 ## Local use
 
 Serve this folder with any static HTTP server and open its local URL. The app fetches `data.json`, so opening `index.html` directly as a `file://` URL is not supported. On a local static server it can still load and sync with the same JSONBin.

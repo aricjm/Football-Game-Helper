@@ -4,11 +4,46 @@ const STORAGE_KEY = "gridiron-index.players.v1";
 const DATA_FILE = "./data.json";
 const JSONBIN_API = "https://api.jsonbin.io/v3";
 const JSONBIN_BIN_ID = "6b10725375de94618d3e69a3";
+const TEAM_LOGOS = {
+  "49ers": "sf",
+  Bears: "chi",
+  Bengals: "cin",
+  Bills: "buf",
+  Broncos: "den",
+  Browns: "cle",
+  Bucs: "tb",
+  Cardinals: "ari",
+  Chargers: "lac",
+  Chiefs: "kc",
+  Colts: "ind",
+  Cowboys: "dal",
+  Dolphins: "mia",
+  Eagles: "phi",
+  Falcons: "atl",
+  Giants: "nyg",
+  Jags: "jax",
+  Jets: "nyj",
+  Lions: "det",
+  Packers: "gb",
+  Panthers: "car",
+  Patriots: "ne",
+  Raiders: "lv",
+  Rams: "lar",
+  Ravens: "bal",
+  Redskins: "wsh",
+  Saints: "no",
+  Seahawks: "sea",
+  Steelers: "pit",
+  Texans: "hou",
+  Titans: "ten",
+  Vikings: "min",
+};
 
 const state = {
   players: [],
   positions: new Set(POSITIONS),
   eras: new Set(ERAS),
+  teams: new Set(),
   sortBy: "RT",
   sortDirection: -1,
   syncReady: false,
@@ -19,8 +54,7 @@ const elements = {
   table: document.querySelector("#players-table"),
   positions: document.querySelector("#position-filters"),
   eras: document.querySelector("#era-filters"),
-  teamFilter: document.querySelector("#team-filter"),
-  teamOptions: document.querySelector("#team-options"),
+  teams: document.querySelector("#team-filters"),
   search: document.querySelector("#player-search"),
   visibleCount: document.querySelector("#visible-count"),
   totalCount: document.querySelector("#total-count"),
@@ -110,35 +144,75 @@ function addChoice(container, value, selectedSet, onChange, label = value) {
   container.append(choice);
 }
 
+function addTeamChoice(container, team) {
+  const choice = document.createElement("label");
+  choice.className = "choice team-choice";
+  choice.title = team;
+
+  const input = document.createElement("input");
+  input.type = "checkbox";
+  input.value = team;
+  input.checked = state.teams.has(team);
+  input.setAttribute("aria-label", team);
+  input.addEventListener("change", () => {
+    if (input.checked) state.teams.add(team);
+    else state.teams.delete(team);
+    render();
+  });
+
+  const image = document.createElement("img");
+  image.alt = "";
+
+  const fallback = document.createElement("span");
+  fallback.className = "team-fallback";
+  fallback.textContent = (TEAM_LOGOS[team] || team.split(/\s+/).map((part) => part[0]).join("").slice(0, 3)).toUpperCase();
+  fallback.setAttribute("aria-hidden", "true");
+
+  if (TEAM_LOGOS[team]) {
+    image.src = `https://a.espncdn.com/i/teamlogos/nfl/500/${TEAM_LOGOS[team]}.png`;
+    image.loading = "lazy";
+    image.addEventListener("error", () => choice.classList.add("logo-failed"), { once: true });
+  } else {
+    choice.classList.add("logo-failed");
+  }
+
+  choice.append(input, image, fallback);
+  container.append(choice);
+}
+
 function renderFilters() {
   elements.positions.replaceChildren();
   elements.eras.replaceChildren();
+  elements.teams.replaceChildren();
   const otherPositions = [...new Set(state.players.map((player) => player.POS))]
-    .filter((position) => !POSITIONS.includes(position))
+    .filter((position) => !POSITIONS.includes(position) && position !== "RS")
     .sort();
   [...POSITIONS, ...otherPositions].forEach((position) => {
-    if (!state.positions.has(position) && state.positions.size === 0) return;
     addChoice(elements.positions, position, state.positions, render, position);
   });
   ERAS.forEach((era) => addChoice(elements.eras, era, state.eras, render));
-  const teams = [...new Set(state.players.map((player) => player.TEAM))].sort((a, b) => a.localeCompare(b));
-  elements.teamOptions.replaceChildren();
-  teams.forEach((team) => {
-    const option = document.createElement("option");
-    option.value = team;
-    elements.teamOptions.append(option);
-  });
+  const teams = [...new Set(state.players.map((player) => player.TEAM))]
+    .sort((a, b) => a.localeCompare(b));
+  teams.forEach((team) => addTeamChoice(elements.teams, team));
+  document.querySelector("#select-all-teams").disabled = !state.syncReady ||
+    (teams.length > 0 && teams.every((team) => state.teams.has(team)));
+  document.querySelector("#clear-all-teams").disabled = !state.syncReady || state.teams.size === 0;
+}
+
+function setTeamSelection(selected) {
+  state.teams = selected ? new Set(state.players.map((player) => player.TEAM)) : new Set();
+  renderFilters();
+  render();
 }
 
 function currentPlayers() {
   const search = elements.search.value.trim().toLocaleLowerCase();
-  const team = elements.teamFilter.value.trim().toLocaleLowerCase();
   return state.players
     .map((player, index) => ({ player, index }))
     .filter(({ player }) =>
       state.positions.has(player.POS) &&
       state.eras.has(player.ERA) &&
-      (!team || player.TEAM.toLocaleLowerCase().includes(team)) &&
+      state.teams.has(player.TEAM) &&
       (!search || Object.values(player).some((value) => String(value).toLocaleLowerCase().includes(search)))
     )
     .sort((a, b) => {
@@ -184,7 +258,7 @@ function renderTable(players) {
     setCell(row, player.PLAYER, "player-name");
     const rating = setCell(row, player.RT, "rating");
     rating.textContent = String(player.RT);
-    setCell(row, player.TEAM);
+    setCell(row, player.TEAM, "team-name");
     const era = setCell(row, player.ERA);
     era.replaceChildren();
     const eraBadge = document.createElement("span");
@@ -212,13 +286,15 @@ function renderTable(players) {
 }
 
 function renderStats(visiblePlayers) {
-  elements.visibleCount.textContent = visiblePlayers.length.toLocaleString();
-  elements.totalCount.textContent = `of ${state.players.length.toLocaleString()} total players`;
+  if (elements.visibleCount) elements.visibleCount.textContent = visiblePlayers.length.toLocaleString();
+  if (elements.totalCount) elements.totalCount.textContent = `of ${state.players.length.toLocaleString()} total players`;
   const top = [...state.players].sort((a, b) => b.RT - a.RT)[0];
-  elements.topRating.textContent = top ? String(top.RT) : "—";
-  elements.topPlayer.textContent = top ? `${top.PLAYER} · ${top.TEAM}` : "No players yet";
-  elements.teamCount.textContent = new Set(state.players.map((player) => player.TEAM)).size.toLocaleString();
-  elements.rosterCount.textContent = `${visiblePlayers.length.toLocaleString()} RECORD${visiblePlayers.length === 1 ? "" : "S"}`;
+  if (elements.topRating) elements.topRating.textContent = top ? String(top.RT) : "—";
+  if (elements.topPlayer) elements.topPlayer.textContent = top ? `${top.PLAYER} · ${top.TEAM}` : "No players yet";
+  if (elements.teamCount) elements.teamCount.textContent = new Set(state.players.map((player) => player.TEAM)).size.toLocaleString();
+  if (elements.rosterCount) {
+    elements.rosterCount.textContent = `${visiblePlayers.length.toLocaleString()} RECORD${visiblePlayers.length === 1 ? "" : "S"}`;
+  }
   document.querySelectorAll("th.sortable").forEach((heading) => {
     const mark = heading.querySelector(".sort-mark");
     mark.textContent = heading.dataset.sort === state.sortBy ? (state.sortDirection === 1 ? "↑" : "↓") : "";
@@ -226,7 +302,6 @@ function renderStats(visiblePlayers) {
       ? (state.sortDirection === 1 ? "ascending" : "descending")
       : "none");
   });
-  document.querySelector("#clear-team").hidden = !elements.teamFilter.value;
 }
 
 function render() {
@@ -237,25 +312,86 @@ function render() {
   document.querySelector("#import-data").disabled = !state.syncReady;
 }
 
-function resetFilters() {
-  state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
-  state.eras = new Set(ERAS);
-  elements.teamFilter.value = "";
+function clearFilters() {
+  state.positions = new Set();
+  state.eras = new Set();
+  state.teams = new Set();
   elements.search.value = "";
   renderFilters();
   render();
 }
 
 function setFormOptions() {
-  const positionSelect = elements.playerForm.elements.POS;
-  const positions = [...new Set([...POSITIONS, ...state.players.map((player) => player.POS)])];
-  positionSelect.replaceChildren(...positions.map((position) => new Option(position, position)));
-  const eraSelect = elements.playerForm.elements.ERA;
-  eraSelect.replaceChildren(...ERAS.map((era) => new Option(era, era)));
+  renderRadioOptions(document.querySelector("#position-radio-options"), "POS", POSITIONS);
+  renderRadioOptions(document.querySelector("#era-radio-options"), "ERA", ERAS, (era) => {
+    renderYearOptions(era);
+  });
+  renderRadioOptions(
+    document.querySelector("#rating-radio-options"),
+    "RT",
+    Array.from({ length: 20 }, (_, index) => String(index + 80)),
+  );
+  const teams = [...new Set([...Object.keys(TEAM_LOGOS), ...state.players.map((player) => player.TEAM)])]
+    .sort((a, b) => a.localeCompare(b));
+  renderRadioOptions(document.querySelector("#team-radio-options"), "TEAM", teams, null, true);
+  renderYearOptions("");
 }
 
-function eraForYear(year) {
-  return `${String(Math.floor(year / 10) * 10).slice(-2)}s`;
+function renderRadioOptions(container, name, values, onChange = null, useTeamLogos = false) {
+  container.replaceChildren();
+  values.forEach((value, index) => {
+    const label = document.createElement("label");
+    label.className = `choice add-radio-choice${useTeamLogos ? " add-team-radio" : ""}`;
+    if (useTeamLogos) label.title = value;
+
+    const input = document.createElement("input");
+    input.type = "radio";
+    input.name = name;
+    input.value = value;
+    input.required = true;
+    input.id = `add-${name.toLowerCase()}-${index}`;
+    if (onChange) {
+      input.addEventListener("change", () => onChange(value));
+    }
+
+    if (useTeamLogos) {
+      const image = document.createElement("img");
+      image.alt = "";
+      const fallback = document.createElement("span");
+      fallback.className = "team-fallback";
+      fallback.textContent = (TEAM_LOGOS[value] || value.split(/\s+/).map((part) => part[0]).join("").slice(0, 3)).toUpperCase();
+      fallback.setAttribute("aria-hidden", "true");
+      if (TEAM_LOGOS[value]) {
+        image.src = `https://a.espncdn.com/i/teamlogos/nfl/500/${TEAM_LOGOS[value]}.png`;
+        image.loading = "lazy";
+        image.addEventListener("error", () => label.classList.add("logo-failed"), { once: true });
+      } else {
+        label.classList.add("logo-failed");
+      }
+      label.append(input, image, fallback);
+      label.setAttribute("aria-label", value);
+    } else {
+      const text = document.createElement("span");
+      text.textContent = value;
+      label.append(input, text);
+    }
+    container.append(label);
+  });
+}
+
+function renderYearOptions(era) {
+  const container = document.querySelector("#year-radio-options");
+  const hint = document.querySelector("#year-radio-hint");
+  container.replaceChildren();
+  if (!era) {
+    hint.hidden = false;
+    return;
+  }
+  const eraNumber = Number(era.slice(0, 2));
+  const decade = (eraNumber >= 60 ? 1900 : 2000) + eraNumber;
+  const years = Array.from({ length: 10 }, (_, index) => String(decade + index));
+  renderRadioOptions(container, "YEAR", years);
+  hint.hidden = true;
 }
 
 function exportPlayers() {
@@ -300,6 +436,7 @@ async function loadPlayers() {
     savePlayers({ sync: false });
   }
   state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
+  state.teams = new Set(state.players.map((player) => player.TEAM));
   renderFilters();
   setFormOptions();
   render();
@@ -308,6 +445,7 @@ async function loadPlayers() {
     const players = await fetchCloudPlayers();
     state.players = players;
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
+    state.teams = new Set(state.players.map((player) => player.TEAM));
     savePlayers({ sync: false });
     state.syncReady = true;
     renderFilters();
@@ -342,6 +480,7 @@ async function refreshCloudPlayers() {
     if (versionAtStart !== state.syncVersion || syncDirty || syncInFlight) return;
     state.players = players;
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
+    state.teams = new Set(state.players.map((player) => player.TEAM));
     savePlayers({ sync: false });
     renderFilters();
     setFormOptions();
@@ -388,19 +527,10 @@ async function syncPlayersToCloud() {
 }
 
 document.querySelector("#add-player").addEventListener("click", () => {
-  setFormOptions();
   elements.playerForm.reset();
-  elements.playerForm.elements.ERA.value = "20s";
+  setFormOptions();
   elements.playerDialog.showModal();
   elements.playerForm.elements.PLAYER.focus();
-});
-
-elements.playerForm.elements.YEAR.addEventListener("input", (event) => {
-  const year = Number(event.target.value);
-  if (year >= 1900 && year <= 2099) {
-    const era = eraForYear(year);
-    if (ERAS.includes(era)) elements.playerForm.elements.ERA.value = era;
-  }
 });
 
 elements.playerForm.addEventListener("submit", (event) => {
@@ -420,6 +550,7 @@ elements.playerForm.addEventListener("submit", (event) => {
   savePlayers();
   state.positions.add(player.POS);
   state.eras.add(player.ERA);
+  state.teams.add(player.TEAM);
   renderFilters();
   setFormOptions();
   render();
@@ -431,13 +562,10 @@ document.querySelectorAll("[data-close-dialog]").forEach((button) => {
   button.addEventListener("click", () => button.closest("dialog").close());
 });
 
-elements.teamFilter.addEventListener("input", render);
 elements.search.addEventListener("input", render);
-document.querySelector("#clear-team").addEventListener("click", () => {
-  elements.teamFilter.value = "";
-  render();
-});
-document.querySelector("#clear-filters").addEventListener("click", resetFilters);
+document.querySelector("#clear-filters").addEventListener("click", clearFilters);
+document.querySelector("#select-all-teams").addEventListener("click", () => setTeamSelection(true));
+document.querySelector("#clear-all-teams").addEventListener("click", () => setTeamSelection(false));
 document.querySelector("#export-data").addEventListener("click", exportPlayers);
 document.querySelector("#import-data").addEventListener("click", () => document.querySelector("#import-file").click());
 document.querySelector("#import-file").addEventListener("change", async (event) => {
@@ -450,6 +578,7 @@ document.querySelector("#import-file").addEventListener("change", async (event) 
     state.players = players;
     savePlayers();
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
+    state.teams = new Set(state.players.map((player) => player.TEAM));
     renderFilters();
     setFormOptions();
     render();
