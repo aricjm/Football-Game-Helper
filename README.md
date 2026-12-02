@@ -12,7 +12,7 @@ Serve this folder with any static HTTP server and open its local URL. The app fe
 2. In Netlify, choose **Add new site → Import an existing project**, connect GitHub, and select this repository. Leave the build command empty; the included `netlify.toml` sets the publish directory and functions folder.
 3. In the Netlify site’s **Environment variables** settings, add:
    - `JSONBIN_MASTER_KEY` — your JSONBin master key; mark it as a secret/sensitive value.
-   - `JSONBIN_BIN_ID` — `6b10725375de94618d3e69a3`, the bin containing the roster.
+   - `JSONBIN_BIN_ID` — the bin containing the roster.
    - `SYNC_TOKEN` — a separate, strong passcode for app sync. Do not reuse your JSONBin master key.
    - `ALLOWED_ORIGIN` — the exact origin serving the app, e.g. `https://your-site.netlify.app` (no trailing slash or path). If the app will instead be opened from GitHub Pages, use that exact Pages origin.
 4. Deploy again after adding or changing environment variables.
