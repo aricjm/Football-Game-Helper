@@ -1,7 +1,7 @@
 const POSITIONS = ["QB", "RB", "WR", "TE", "DEF"];
 const ERAS = ["60s", "70s", "80s", "90s", "00s", "10s", "20s"];
 const STORAGE_KEY = "gridiron-index.players.v1";
-const WORKER_URL_KEY = "gridiron-index.worker-url.v1";
+const NETLIFY_URL_KEY = "gridiron-index.netlify-url.v1";
 const DATA_FILE = "./data.json";
 
 const state = {
@@ -32,7 +32,7 @@ const elements = {
   playerForm: document.querySelector("#player-form"),
   cloudDialog: document.querySelector("#cloud-dialog"),
   cloudFeedback: document.querySelector("#cloud-feedback"),
-  workerUrl: document.querySelector("#worker-url"),
+  netlifyUrl: document.querySelector("#netlify-url"),
   syncToken: document.querySelector("#sync-token"),
 };
 
@@ -283,23 +283,23 @@ async function loadPlayers() {
   render();
 }
 
-function cloudBaseUrl() {
-  const rawUrl = elements.workerUrl.value.trim().replace(/\/+$/, "");
+function netlifyBaseUrl() {
+  const rawUrl = elements.netlifyUrl.value.trim().replace(/\/+$/, "");
   const url = new URL(rawUrl);
   if (url.protocol !== "https:" && url.hostname !== "localhost") {
-    throw new Error("Use an HTTPS Worker URL.");
+    throw new Error("Use an HTTPS Netlify site URL.");
   }
   return url.toString().replace(/\/$/, "");
 }
 
 async function cloudRequest(method, payload) {
-  const baseUrl = cloudBaseUrl();
+  const baseUrl = netlifyBaseUrl();
   const token = elements.syncToken.value.trim();
-  if (!token) throw new Error("Enter the sync passcode configured on your Worker.");
+  if (!token) throw new Error("Enter the sync passcode configured in Netlify.");
   sessionStorage.setItem("gridiron-index.sync-token", token);
-  sessionStorage.setItem(WORKER_URL_KEY, baseUrl);
+  sessionStorage.setItem(NETLIFY_URL_KEY, baseUrl);
   state.cloudToken = token;
-  const response = await fetch(`${baseUrl}/api/players`, {
+  const response = await fetch(`${baseUrl}/.netlify/functions/players`, {
     method,
     headers: {
       Authorization: `Bearer ${token}`,
@@ -446,7 +446,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 document.querySelector("#open-cloud").addEventListener("click", () => {
-  elements.workerUrl.value = localStorage.getItem(WORKER_URL_KEY) || "";
+  elements.netlifyUrl.value = localStorage.getItem(NETLIFY_URL_KEY) || "";
   elements.syncToken.value = state.cloudToken;
   setCloudMessage("");
   elements.cloudDialog.showModal();
@@ -454,8 +454,8 @@ document.querySelector("#open-cloud").addEventListener("click", () => {
 document.querySelector("#upload-cloud").addEventListener("click", uploadCloud);
 document.querySelector("#download-cloud").addEventListener("click", downloadCloud);
 elements.cloudDialog.addEventListener("close", () => {
-  const url = elements.workerUrl.value.trim().replace(/\/+$/, "");
-  if (url) localStorage.setItem(WORKER_URL_KEY, url);
+  const url = elements.netlifyUrl.value.trim().replace(/\/+$/, "");
+  if (url) localStorage.setItem(NETLIFY_URL_KEY, url);
 });
 
 loadPlayers().catch((error) => {

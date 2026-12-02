@@ -176,12 +176,12 @@
           </div>
           <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button>
         </div>
-        <p class="modal-copy">Connect to your secured sync Worker. Your JSONBin master key stays on the server and is never placed in this site.</p>
-        <label>Worker URL
-          <input id="worker-url" type="url" placeholder="https://your-worker.example.workers.dev" required>
+        <p class="modal-copy">Connect to your Netlify site. Your JSONBin master key stays in Netlify’s server-side environment and is never placed in this site.</p>
+        <label>Netlify site URL
+          <input id="netlify-url" type="url" placeholder="https://your-site.netlify.app" required>
         </label>
         <label>Sync passcode
-          <input id="sync-token" type="password" autocomplete="current-password" placeholder="Enter the passcode configured on your Worker" required>
+          <input id="sync-token" type="password" autocomplete="current-password" placeholder="Enter the passcode configured in Netlify" required>
         </label>
         <p class="cloud-note">The passcode is kept only for this browser tab. Use Upload to save this device's data, or Download to replace it with the cloud copy.</p>
         <div class="cloud-feedback" id="cloud-feedback" role="status" aria-live="polite"></div>
