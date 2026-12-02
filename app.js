@@ -1,8 +1,9 @@
 const POSITIONS = ["QB", "RB", "WR", "TE", "DEF"];
 const ERAS = ["60s", "70s", "80s", "90s", "00s", "10s", "20s"];
 const STORAGE_KEY = "gridiron-index.players.v1";
-const NETLIFY_URL_KEY = "gridiron-index.netlify-url.v1";
 const DATA_FILE = "./data.json";
+const JSONBIN_API = "https://api.jsonbin.io/v3";
+const JSONBIN_BIN_ID = "6b10725375de94618d3e69a3";
 
 const state = {
   players: [],
@@ -10,7 +11,8 @@ const state = {
   eras: new Set(ERAS),
   sortBy: "RT",
   sortDirection: -1,
-  cloudToken: sessionStorage.getItem("gridiron-index.sync-token") || "",
+  syncReady: false,
+  syncVersion: 0,
 };
 
 const elements = {
@@ -30,13 +32,13 @@ const elements = {
   toast: document.querySelector("#toast"),
   playerDialog: document.querySelector("#player-dialog"),
   playerForm: document.querySelector("#player-form"),
-  cloudDialog: document.querySelector("#cloud-dialog"),
-  cloudFeedback: document.querySelector("#cloud-feedback"),
-  netlifyUrl: document.querySelector("#netlify-url"),
-  syncToken: document.querySelector("#sync-token"),
 };
 
 let toastTimer;
+let syncTimer;
+let syncInFlight = false;
+let syncDirty = false;
+let syncRetryDelay = 5000;
 
 function isPlayerList(value) {
   return Array.isArray(value) && value.every((player) =>
@@ -61,9 +63,26 @@ function cleanPlayers(players) {
   }));
 }
 
-function savePlayers() {
+function savePlayers({ sync = true } = {}) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state.players));
-  elements.saveStatus.textContent = "Saved on this device";
+  if (!sync) return;
+  state.syncVersion += 1;
+  scheduleCloudSave();
+}
+
+function setSyncStatus(message, isError = false) {
+  elements.saveStatus.textContent = message;
+  elements.saveStatus.title = isError ? "Changes are saved on this device, but cloud sync failed." : message;
+  elements.saveStatus.closest(".local-status").classList.toggle("sync-error", isError);
+  elements.saveStatus.closest(".local-status").classList.toggle("syncing", !isError && message !== "Synced");
+}
+
+function scheduleCloudSave() {
+  if (!state.syncReady) return;
+  syncDirty = true;
+  setSyncStatus("Saving…");
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncPlayersToCloud, 500);
 }
 
 function notify(message) {
@@ -177,6 +196,7 @@ function renderTable(players) {
     remove.type = "button";
     remove.className = "remove-button";
     remove.textContent = "Remove";
+    remove.disabled = !state.syncReady;
     remove.setAttribute("aria-label", `Remove ${player.PLAYER}`);
     remove.addEventListener("click", () => {
       state.players.splice(index, 1);
@@ -213,6 +233,8 @@ function render() {
   const visiblePlayers = currentPlayers();
   renderTable(visiblePlayers);
   renderStats(visiblePlayers);
+  document.querySelector("#add-player").disabled = !state.syncReady;
+  document.querySelector("#import-data").disabled = !state.syncReady;
 }
 
 function resetFilters() {
@@ -275,81 +297,93 @@ async function loadPlayers() {
     const parsed = await response.json();
     if (!isPlayerList(parsed)) throw new Error("The starter data file contains invalid player records.");
     state.players = cleanPlayers(parsed);
-    savePlayers();
+    savePlayers({ sync: false });
   }
   state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
   renderFilters();
   setFormOptions();
   render();
-}
-
-function netlifyBaseUrl() {
-  const rawUrl = elements.netlifyUrl.value.trim().replace(/\/+$/, "");
-  const url = new URL(rawUrl);
-  if (url.protocol !== "https:" && url.hostname !== "localhost") {
-    throw new Error("Use an HTTPS Netlify site URL.");
-  }
-  return url.toString().replace(/\/$/, "");
-}
-
-async function cloudRequest(method, payload) {
-  const baseUrl = netlifyBaseUrl();
-  const token = elements.syncToken.value.trim();
-  if (!token) throw new Error("Enter the sync passcode configured in Netlify.");
-  sessionStorage.setItem("gridiron-index.sync-token", token);
-  sessionStorage.setItem(NETLIFY_URL_KEY, baseUrl);
-  state.cloudToken = token;
-  const response = await fetch(`${baseUrl}/.netlify/functions/players`, {
-    method,
-    headers: {
-      Authorization: `Bearer ${token}`,
-      ...(payload ? { "Content-Type": "application/json" } : {}),
-    },
-    ...(payload ? { body: JSON.stringify(payload) } : {}),
-  });
-  const result = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(result.error || `Cloud sync failed (${response.status}).`);
-  return result;
-}
-
-function setCloudMessage(message, isError = false) {
-  elements.cloudFeedback.textContent = message;
-  elements.cloudFeedback.classList.toggle("error", isError);
-}
-
-async function uploadCloud() {
-  setCloudMessage("Uploading your local roster…");
+  setSyncStatus("Connecting…");
   try {
-    await cloudRequest("PUT", { players: state.players });
-    setCloudMessage("Uploaded. Your cloud roster is up to date.");
-    elements.saveStatus.textContent = "Cloud copy updated";
-  } catch (error) {
-    setCloudMessage(error.message, true);
-  }
-}
-
-async function downloadCloud() {
-  setCloudMessage("Checking your cloud roster…");
-  try {
-    const result = await cloudRequest("GET");
-    if (!result.players) {
-      setCloudMessage("The cloud collection is empty. Upload this device's roster first.", true);
-      return;
-    }
-    const players = validateImportedPlayers(result.players);
-    if (!window.confirm(`Replace this device's ${state.players.length} players with ${players.length} cloud players?`)) {
-      setCloudMessage("Download cancelled.");
-      return;
-    }
+    const players = await fetchCloudPlayers();
     state.players = players;
-    savePlayers();
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
+    savePlayers({ sync: false });
+    state.syncReady = true;
     renderFilters();
     setFormOptions();
     render();
-    setCloudMessage(`Downloaded ${players.length.toLocaleString()} players.`);
+    setSyncStatus("Synced");
   } catch (error) {
-    setCloudMessage(error.message, true);
+    state.syncReady = true;
+    render();
+    setSyncStatus("Offline · saved here", true);
+    console.error("Could not load shared roster:", error);
+  }
+}
+
+async function fetchCloudPlayers() {
+  const response = await fetch(`${JSONBIN_API}/b/${JSONBIN_BIN_ID}/latest?meta=false`, { cache: "no-store" });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.error || `Cloud sync failed (${response.status}).`);
+  return validateImportedPlayers(result);
+}
+
+async function refreshCloudPlayers() {
+  if (!state.syncReady || syncInFlight) return;
+  if (syncDirty) {
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(syncPlayersToCloud, 0);
+    return;
+  }
+  const versionAtStart = state.syncVersion;
+  try {
+    const players = await fetchCloudPlayers();
+    if (versionAtStart !== state.syncVersion || syncDirty || syncInFlight) return;
+    state.players = players;
+    state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
+    savePlayers({ sync: false });
+    renderFilters();
+    setFormOptions();
+    render();
+    setSyncStatus("Synced");
+  } catch (error) {
+    setSyncStatus("Offline · saved here", true);
+    console.error("Could not refresh shared roster:", error);
+  }
+}
+
+async function syncPlayersToCloud() {
+  if (!state.syncReady || !syncDirty || syncInFlight) return;
+  syncDirty = false;
+  syncInFlight = true;
+  const versionAtStart = state.syncVersion;
+  const players = JSON.stringify(state.players);
+  setSyncStatus("Saving…");
+  let succeeded = false;
+  try {
+    const response = await fetch(`${JSONBIN_API}/b/${JSONBIN_BIN_ID}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: players,
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || `Cloud sync failed (${response.status}).`);
+    succeeded = true;
+    syncRetryDelay = 5000;
+    if (versionAtStart === state.syncVersion) setSyncStatus("Synced");
+  } catch (error) {
+    syncDirty = true;
+    setSyncStatus("Save failed", true);
+    console.error("Could not save shared roster:", error);
+  } finally {
+    syncInFlight = false;
+    if (syncDirty) {
+      clearTimeout(syncTimer);
+      const delay = succeeded ? 0 : syncRetryDelay;
+      if (!succeeded) syncRetryDelay = Math.min(syncRetryDelay * 2, 60000);
+      syncTimer = setTimeout(syncPlayersToCloud, delay);
+    }
   }
 }
 
@@ -371,6 +405,7 @@ elements.playerForm.elements.YEAR.addEventListener("input", (event) => {
 
 elements.playerForm.addEventListener("submit", (event) => {
   event.preventDefault();
+  if (!state.syncReady) return;
   const form = new FormData(elements.playerForm);
   const player = {
     POS: String(form.get("POS")),
@@ -409,6 +444,7 @@ document.querySelector("#import-file").addEventListener("change", async (event) 
   const file = event.target.files[0];
   if (!file) return;
   try {
+    if (!state.syncReady) throw new Error("Wait for the roster to finish loading before importing.");
     const players = validateImportedPlayers(JSON.parse(await file.text()));
     if (!window.confirm(`Replace this device's ${state.players.length} players with ${players.length} imported players?`)) return;
     state.players = players;
@@ -438,25 +474,14 @@ document.querySelectorAll("th.sortable").forEach((heading) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "/" && !elements.playerDialog.open && !elements.cloudDialog.open &&
+  if (event.key === "/" && !elements.playerDialog.open &&
       !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
     event.preventDefault();
     elements.search.focus();
   }
 });
 
-document.querySelector("#open-cloud").addEventListener("click", () => {
-  elements.netlifyUrl.value = localStorage.getItem(NETLIFY_URL_KEY) || "";
-  elements.syncToken.value = state.cloudToken;
-  setCloudMessage("");
-  elements.cloudDialog.showModal();
-});
-document.querySelector("#upload-cloud").addEventListener("click", uploadCloud);
-document.querySelector("#download-cloud").addEventListener("click", downloadCloud);
-elements.cloudDialog.addEventListener("close", () => {
-  const url = elements.netlifyUrl.value.trim().replace(/\/+$/, "");
-  if (url) localStorage.setItem(NETLIFY_URL_KEY, url);
-});
+window.addEventListener("focus", refreshCloudPlayers);
 
 loadPlayers().catch((error) => {
   elements.saveStatus.textContent = "Data could not be loaded";

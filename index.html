@@ -17,8 +17,7 @@
           <span>GRIDIRON<span class="wordmark-muted"> / INDEX</span></span>
         </a>
         <div class="topbar-actions">
-          <span class="local-status"><span class="status-dot"></span><span id="save-status">Saved on this device</span></span>
-          <button class="button button-quiet" id="open-cloud" type="button">Cloud sync</button>
+          <span class="local-status"><span class="status-dot"></span><span id="save-status">Connecting to cloud…</span></span>
           <button class="button button-primary" id="add-player" type="button"><span aria-hidden="true">+</span> Add player</button>
         </div>
       </header>
@@ -163,31 +162,6 @@
         <div class="modal-actions">
           <button class="button button-quiet" type="button" data-close-dialog>Cancel</button>
           <button class="button button-primary" type="submit">Add to roster <span aria-hidden="true">↗</span></button>
-        </div>
-      </form>
-    </dialog>
-
-    <dialog id="cloud-dialog" class="modal">
-      <form id="cloud-form" class="modal-card cloud-card">
-        <div class="modal-heading">
-          <div>
-            <p class="section-kicker">OPTIONAL CROSS-DEVICE SYNC</p>
-            <h2>Connect your cloud</h2>
-          </div>
-          <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button>
-        </div>
-        <p class="modal-copy">Connect to your Netlify site. Your JSONBin master key stays in Netlify’s server-side environment and is never placed in this site.</p>
-        <label>Netlify site URL
-          <input id="netlify-url" type="url" placeholder="https://your-site.netlify.app" required>
-        </label>
-        <label>Sync passcode
-          <input id="sync-token" type="password" autocomplete="current-password" placeholder="Enter the passcode configured in Netlify" required>
-        </label>
-        <p class="cloud-note">The passcode is kept only for this browser tab. Use Upload to save this device's data, or Download to replace it with the cloud copy.</p>
-        <div class="cloud-feedback" id="cloud-feedback" role="status" aria-live="polite"></div>
-        <div class="modal-actions modal-actions-split">
-          <button class="button button-quiet" type="button" id="download-cloud">Download cloud data</button>
-          <button class="button button-primary" type="button" id="upload-cloud">Upload this device <span aria-hidden="true">↗</span></button>
         </div>
       </form>
     </dialog>

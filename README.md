@@ -1,27 +1,20 @@
 # Gridiron Index
 
-A responsive, dark-mode player roster. The 502 starter players load from `data.json`; changes are saved in the current browser. Use **Export JSON** and **Import JSON** for a portable backup, or deploy the included Netlify Function to sync a shared roster through JSONBin.
+A responsive, dark-mode player roster. The app automatically loads the shared roster from the public JSONBin and saves additions, removals, and imported rosters back to it. Changes are also saved locally in the browser as a fallback.
 
-## Run locally
-
-Serve this folder with any static HTTP server and open its local URL. The app fetches `data.json`, so opening `index.html` directly as a `file://` URL is not supported.
-
-## Deploy to Netlify and connect JSONBin
+## Deploy on GitHub Pages
 
 1. Push this repository to GitHub.
-2. In Netlify, choose **Add new site → Import an existing project**, connect GitHub, and select this repository. Leave the build command empty; the included `netlify.toml` sets the publish directory and functions folder.
-3. In the Netlify site’s **Environment variables** settings, add:
-   - `JSONBIN_MASTER_KEY` — your JSONBin master key; mark it as a secret/sensitive value.
-   - `JSONBIN_BIN_ID` — the bin containing the roster.
-   - `SYNC_TOKEN` — a separate, strong passcode for app sync. Do not reuse your JSONBin master key.
-   - `ALLOWED_ORIGIN` — the exact origin serving the app, e.g. `https://your-site.netlify.app` (no trailing slash or path). If the app will instead be opened from GitHub Pages, use that exact Pages origin.
-4. Deploy again after adding or changing environment variables.
-5. In Gridiron Index, open **Cloud sync**. Enter the Netlify site URL and `SYNC_TOKEN`, then select **Download cloud data** to load your existing bin. On another device, enter the same URL and passcode and download again.
+2. In the repository, open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
+4. Open the published Pages URL. The app fetches the latest roster from JSONBin on startup and saves roster changes there automatically.
 
-The Netlify Function in `netlify/functions/players.mjs` keeps the JSONBin key server-side, checks the app origin and passcode, and validates roster data. The site can be opened from Netlify (recommended) or hosted separately on GitHub Pages; for a separate frontend, allow its exact origin in `ALLOWED_ORIGIN`. Upload replaces the cloud roster; download replaces the local roster after confirmation. Keep JSON backups before replacing data.
+No Netlify function, server, master key, or passcode is needed. The public bin ID is in `app.js`; it is not a secret.
 
-### Local Netlify testing
+## Local use
 
-Install the Netlify CLI, then run `netlify dev` in this folder. Configure the same environment variables for the local site, with `ALLOWED_ORIGIN` set to the local URL printed by the CLI. Enter that local URL in **Cloud sync**.
+Serve this folder with any static HTTP server and open its local URL. The app fetches `data.json`, so opening `index.html` directly as a `file://` URL is not supported. On a local static server it can still load and sync with the same JSONBin.
 
-**Credential hygiene:** a master key pasted into chat or any other shared location should be rotated in JSONBin before configuring Netlify. Never add it to the frontend source or commit it to Git.
+## Important: public read and write access
+
+The app connects directly to the public bin using unauthenticated browser requests. The read and write flow was tested successfully. Anyone who discovers the bin ID can read, replace, or erase its roster. Do not store private data there. Use **Export JSON** regularly to keep a backup. If the bin owner later changes its public permissions or JSONBin stops allowing browser updates, cloud sync will fail; the app will show an offline status and keep edits in that browser's local storage.

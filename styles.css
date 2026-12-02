@@ -73,6 +73,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
   margin-right: 10px;
   font: 11px var(--mono);
 }
+.local-status.syncing { color: #a9bd91; }
+.local-status.sync-error { color: #ff9a91; }
 .status-dot, .roster-indicator {
   display: inline-block;
   width: 7px;
@@ -355,12 +357,6 @@ tbody tr:hover { background: rgba(255,255,255,.025); }
 .form-wide { grid-column: 1 / -1; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 23px; }
 .modal-copy { margin: -5px 0 17px; color: #9aa6a9; font-size: 12px; line-height: 1.6; }
-.cloud-card > label { margin-top: 13px; }
-.cloud-note { margin: 12px 0 0; color: #77858a; font-size: 10px; line-height: 1.5; }
-.cloud-feedback { min-height: 18px; margin-top: 8px; color: var(--green); font: 10px var(--mono); }
-.cloud-feedback.error { color: #ff9a91; }
-.modal-actions-split { justify-content: space-between; }
-.modal-actions-split .button { padding: 0 10px; font-size: 10px; }
 .toast {
   position: fixed;
   right: 22px;
@@ -415,8 +411,8 @@ tbody tr:hover { background: rgba(255,255,255,.025); }
   th, td { padding-right: 10px; padding-left: 10px; }
   .page-footer { gap: 8px; font-size: 7px; }
   .modal-card { padding: 19px 16px; }
-  .modal-actions-split { gap: 6px; }
-  .modal-actions-split .button { flex: 1; padding: 0 6px; font-size: 9px; }
+  .local-status { gap: 5px; margin-right: 1px; font-size: 8px; }
+  .local-status span:last-child { max-width: 82px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 }
 
 @media (prefers-reduced-motion: reduce) {
