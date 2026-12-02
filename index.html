@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b1014">
-    <meta name="description" content="A searchable, personal archive of football players and ratings.">
+    <meta name="description" content="A personal archive of football players and ratings, filterable by position, era, and team.">
     <title>Gridiron Index</title>
     <link rel="stylesheet" href="./styles.css">
     <script src="./app.js" defer></script>
@@ -57,11 +57,11 @@
       <section class="filter-panel" aria-label="Player filters">
         <div class="filter-heading">
           <div>
-            <p class="section-kicker">REFINE YOUR SEARCH</p>
+            <p class="section-kicker">FILTER YOUR ROSTER</p>
             <h2>Find your player</h2>
           </div>
           <button class="button button-quiet button-small clear-filters-button" id="clear-filters" type="button">
-            <span aria-hidden="true">×</span> Clear all filters
+            <span aria-hidden="true">×</span> Clear teams
           </button>
         </div>
 
@@ -84,14 +84,6 @@
               </div>
             </div>
             <div class="choice-list team-list" id="team-filters"></div>
-          </div>
-          <div class="filter-group search-group">
-            <label class="filter-label" for="player-search">SEARCH</label>
-            <div class="team-input-wrap">
-              <span class="search-icon" aria-hidden="true">⌕</span>
-              <input id="player-search" type="search" placeholder="Name, team, year..." autocomplete="off">
-              <kbd>/</kbd>
-            </div>
           </div>
         </div>
       </section>

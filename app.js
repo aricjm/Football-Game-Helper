@@ -55,7 +55,6 @@ const elements = {
   positions: document.querySelector("#position-filters"),
   eras: document.querySelector("#era-filters"),
   teams: document.querySelector("#team-filters"),
-  search: document.querySelector("#player-search"),
   visibleCount: document.querySelector("#visible-count"),
   totalCount: document.querySelector("#total-count"),
   topRating: document.querySelector("#top-rating"),
@@ -206,14 +205,12 @@ function setTeamSelection(selected) {
 }
 
 function currentPlayers() {
-  const search = elements.search.value.trim().toLocaleLowerCase();
   return state.players
     .map((player, index) => ({ player, index }))
     .filter(({ player }) =>
       state.positions.has(player.POS) &&
       state.eras.has(player.ERA) &&
-      state.teams.has(player.TEAM) &&
-      (!search || Object.values(player).some((value) => String(value).toLocaleLowerCase().includes(search)))
+      state.teams.has(player.TEAM)
     )
     .sort((a, b) => {
       const left = a.player[state.sortBy];
@@ -240,7 +237,7 @@ function renderTable(players) {
     const cell = document.createElement("td");
     cell.colSpan = 7;
     cell.className = "empty-row";
-    cell.textContent = "No players match these filters. Try adjusting your search.";
+    cell.textContent = "No players match these filters. Try adjusting your selections.";
     row.append(cell);
     elements.table.append(row);
     return;
@@ -313,10 +310,7 @@ function render() {
 }
 
 function clearFilters() {
-  state.positions = new Set();
-  state.eras = new Set();
   state.teams = new Set();
-  elements.search.value = "";
   renderFilters();
   render();
 }
@@ -562,7 +556,6 @@ document.querySelectorAll("[data-close-dialog]").forEach((button) => {
   button.addEventListener("click", () => button.closest("dialog").close());
 });
 
-elements.search.addEventListener("input", render);
 document.querySelector("#clear-filters").addEventListener("click", clearFilters);
 document.querySelector("#select-all-teams").addEventListener("click", () => setTeamSelection(true));
 document.querySelector("#clear-all-teams").addEventListener("click", () => setTeamSelection(false));
@@ -600,14 +593,6 @@ document.querySelectorAll("th.sortable").forEach((heading) => {
     }
     render();
   });
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "/" && !elements.playerDialog.open &&
-      !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
-    event.preventDefault();
-    elements.search.focus();
-  }
 });
 
 window.addEventListener("focus", refreshCloudPlayers);

@@ -179,27 +179,17 @@ h1 span { color: var(--green); }
 .filter-heading, .roster-heading { justify-content: space-between; }
 .section-kicker { margin: 0 0 4px; color: #76858b; font-size: 8px; }
 .filter-heading h2, .modal-heading h2 { margin: 0; font: 600 19px var(--display); letter-spacing: -.035em; }
-.text-button {
-  border: 0;
-  background: transparent;
-  color: #9eaaad;
-  cursor: pointer;
-  font: 10px var(--mono);
-}
-.text-button:hover { color: var(--green); }
-.text-button span { margin-left: 4px; color: var(--green); }
 .filter-grid {
   display: grid;
-  grid-template-columns: 1.03fr 1.25fr 1.55fr;
+  grid-template-columns: 1fr 1fr;
   grid-template-areas:
-    "position era search"
+    "position era"
     "teams teams teams";
   gap: 18px;
   margin-top: 21px;
 }
 .position-group { grid-area: position; }
 .era-group { grid-area: era; }
-.search-group { grid-area: search; }
 .team-group { grid-area: teams; }
 .filter-group { min-width: 0; }
 .team-filter-heading { display: flex; align-items: flex-start; justify-content: space-between; }
@@ -278,48 +268,6 @@ h1 span { color: var(--green); }
 }
 .team-choice.logo-failed .team-fallback { display: grid; }
 .team-choice.logo-failed img { display: none; }
-.team-input-wrap {
-  position: relative;
-  display: flex;
-  height: 34px;
-  align-items: center;
-  border: 1px solid #2a353b;
-  border-radius: 4px;
-  background: #0e1519;
-}
-.team-input-wrap:focus-within { border-color: #617657; }
-.team-input-wrap input {
-  width: 100%;
-  min-width: 0;
-  height: 100%;
-  border: 0;
-  outline: 0;
-  padding: 0 29px;
-  background: transparent;
-  color: var(--text);
-  font-size: 11px;
-}
-.team-input-wrap input::placeholder { color: #69777d; }
-.search-icon { position: absolute; left: 9px; top: 5px; color: #77868b; font: 21px var(--sans); transform: rotate(-20deg); }
-.team-input-wrap kbd {
-  position: absolute;
-  right: 8px;
-  border: 1px solid #303b40;
-  border-radius: 3px;
-  padding: 1px 5px;
-  color: #819095;
-  font: 9px var(--mono);
-}
-.team-clear {
-  position: absolute;
-  right: 7px;
-  border: 0;
-  background: transparent;
-  color: #9eaaad;
-  cursor: pointer;
-  font-size: 18px;
-}
-
 .roster-section { margin-top: 27px; }
 .roster-heading { min-height: 41px; margin-bottom: 9px; }
 .roster-title { gap: 9px; }
@@ -486,7 +434,6 @@ tbody tr:hover { background: rgba(255,255,255,.025); }
     grid-template-columns: 1fr 1fr;
     grid-template-areas:
       "position era"
-      "search search"
       "teams teams";
     row-gap: 17px;
   }
@@ -517,7 +464,6 @@ tbody tr:hover { background: rgba(255,255,255,.025); }
     grid-template-areas:
       "position position"
       "era era"
-      "search search"
       "teams teams";
   }
   .choice { min-height: 27px; padding: 0 9px; }
