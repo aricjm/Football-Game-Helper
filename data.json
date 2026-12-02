@@ -1,0 +1,4018 @@
+[
+  {
+    "POS": "DEF",
+    "YEAR": 1969,
+    "PLAYER": "Vikings",
+    "RT": 99,
+    "TEAM": "Vikings",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2003,
+    "PLAYER": "Randy Moss",
+    "RT": 98,
+    "TEAM": "Vikings",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1971,
+    "PLAYER": "Vikings",
+    "RT": 98,
+    "TEAM": "Vikings",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1998,
+    "PLAYER": "Randy Moss",
+    "RT": 97,
+    "TEAM": "Vikings",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2012,
+    "PLAYER": "Adrian Peterson",
+    "RT": 95,
+    "TEAM": "Vikings",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2022,
+    "PLAYER": "Justin Jefferson",
+    "RT": 95,
+    "TEAM": "Vikings",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2004,
+    "PLAYER": "Daunte Culpepper",
+    "RT": 94,
+    "TEAM": "Vikings",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1975,
+    "PLAYER": "Chuck Foreman",
+    "RT": 94,
+    "TEAM": "Vikings",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1998,
+    "PLAYER": "Randall Cunningham",
+    "RT": 94,
+    "TEAM": "Vikings",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1972,
+    "PLAYER": "John Gilliam",
+    "RT": 92,
+    "TEAM": "Vikings",
+    "ERA": "70s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1976,
+    "PLAYER": "Vikings",
+    "RT": 92,
+    "TEAM": "Vikings",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2009,
+    "PLAYER": "Adrian Peterson",
+    "RT": 91,
+    "TEAM": "Vikings",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1995,
+    "PLAYER": "Cris Carter",
+    "RT": 90,
+    "TEAM": "Vikings",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1970,
+    "PLAYER": "Gene Washington",
+    "RT": 89,
+    "TEAM": "Vikings",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1975,
+    "PLAYER": "Fran Tarkenton",
+    "RT": 89,
+    "TEAM": "Vikings",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2020,
+    "PLAYER": "Dalvin Cook",
+    "RT": 83,
+    "TEAM": "Vikings",
+    "ERA": "20s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1967,
+    "PLAYER": "Titans",
+    "RT": 97,
+    "TEAM": "Titans",
+    "ERA": "60s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1967,
+    "PLAYER": "Titans",
+    "RT": 96,
+    "TEAM": "Titans",
+    "ERA": "60s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2000,
+    "PLAYER": "Titans",
+    "RT": 95,
+    "TEAM": "Titans",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2008,
+    "PLAYER": "Titans",
+    "RT": 93,
+    "TEAM": "Titans",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1990,
+    "PLAYER": "Warren Moon",
+    "RT": 91,
+    "TEAM": "Titans",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2009,
+    "PLAYER": "Chris Johnson",
+    "RT": 90,
+    "TEAM": "Titans",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2020,
+    "PLAYER": "Derrick Henry",
+    "RT": 90,
+    "TEAM": "Titans",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1975,
+    "PLAYER": "Ken Burrough",
+    "RT": 90,
+    "TEAM": "Titans",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1989,
+    "PLAYER": "Warren Moon",
+    "RT": 89,
+    "TEAM": "Titans",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1982,
+    "PLAYER": "Dave Casper",
+    "RT": 89,
+    "TEAM": "Titans",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2019,
+    "PLAYER": "Derrick Henry",
+    "RT": 88,
+    "TEAM": "Titans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2010,
+    "PLAYER": "Chris Johnson",
+    "RT": 88,
+    "TEAM": "Titans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2023,
+    "PLAYER": "DeAndre Hopkins",
+    "RT": 88,
+    "TEAM": "Titans",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1985,
+    "PLAYER": "Earl Campbell",
+    "RT": 85,
+    "TEAM": "Titans",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1985,
+    "PLAYER": "Drew Hill",
+    "RT": 85,
+    "TEAM": "Titans",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1992,
+    "PLAYER": "Haywood Jeffires",
+    "RT": 85,
+    "TEAM": "Titans",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2003,
+    "PLAYER": "Derrick Mason (McCareins)",
+    "RT": 83,
+    "TEAM": "Titans",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1999,
+    "PLAYER": "Eddie George",
+    "RT": 82,
+    "TEAM": "Titans",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "AJ Brown",
+    "RT": 81,
+    "TEAM": "Titans",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2019,
+    "PLAYER": "AJ Brown",
+    "RT": 80,
+    "TEAM": "Titans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2015,
+    "PLAYER": "Delanie Walker",
+    "RT": 80,
+    "TEAM": "Titans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2017,
+    "PLAYER": "DeAndre Hopkins",
+    "RT": 95,
+    "TEAM": "Texans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2009,
+    "PLAYER": "Andre Johnson",
+    "RT": 92,
+    "TEAM": "Texans",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2010,
+    "PLAYER": "Arian Foster",
+    "RT": 91,
+    "TEAM": "Texans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2012,
+    "PLAYER": "Andre Johnson",
+    "RT": 91,
+    "TEAM": "Texans",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2025,
+    "PLAYER": "Texans",
+    "RT": 91,
+    "TEAM": "Texans",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1982,
+    "PLAYER": "Marcus Allen",
+    "RT": 95,
+    "TEAM": "Raiders",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1982,
+    "PLAYER": "Cliff Branch",
+    "RT": 95,
+    "TEAM": "Raiders",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2002,
+    "PLAYER": "Jerry Rice",
+    "RT": 94,
+    "TEAM": "Raiders",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1983,
+    "PLAYER": "Todd Christensen",
+    "RT": 94,
+    "TEAM": "Raiders",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2022,
+    "PLAYER": "Devante Adams",
+    "RT": 93,
+    "TEAM": "Raiders",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Randy Moss",
+    "RT": 91,
+    "TEAM": "Raiders",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2002,
+    "PLAYER": "Rich Gannon",
+    "RT": 86,
+    "TEAM": "Raiders",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1990,
+    "PLAYER": "Marcus Allen",
+    "RT": 86,
+    "TEAM": "Raiders",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1994,
+    "PLAYER": "Tim Brown",
+    "RT": 86,
+    "TEAM": "Raiders",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2001,
+    "PLAYER": "Tim Brown",
+    "RT": 84,
+    "TEAM": "Raiders",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2022,
+    "PLAYER": "Josh Jacobs",
+    "RT": 84,
+    "TEAM": "Raiders",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2018,
+    "PLAYER": "Jordy Nelson",
+    "RT": 82,
+    "TEAM": "Raiders",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2018,
+    "PLAYER": "Jordy Nelson",
+    "RT": 82,
+    "TEAM": "Raiders",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2020,
+    "PLAYER": "Darren Waller",
+    "RT": 82,
+    "TEAM": "Raiders",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1999,
+    "PLAYER": "Rich Gannon",
+    "RT": 82,
+    "TEAM": "Raiders",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1992,
+    "PLAYER": "Eric Dickerson",
+    "RT": 82,
+    "TEAM": "Raiders",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2007,
+    "PLAYER": "Daunte Culpepper",
+    "RT": 81,
+    "TEAM": "Raiders",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1960,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Raiders",
+    "ERA": "60s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1997,
+    "PLAYER": "Ricky Dudley",
+    "RT": 80,
+    "TEAM": "Raiders",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2000,
+    "PLAYER": "Ravens",
+    "RT": 97,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2006,
+    "PLAYER": "Ravens",
+    "RT": 96,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2024,
+    "PLAYER": "Lamar Jackson",
+    "RT": 93,
+    "TEAM": "Ravens",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2000,
+    "PLAYER": "Shannon Sharpe",
+    "RT": 91,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2011,
+    "PLAYER": "Ray Rice",
+    "RT": 90,
+    "TEAM": "Ravens",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2023,
+    "PLAYER": "Ravens",
+    "RT": 90,
+    "TEAM": "Ravens",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2002,
+    "PLAYER": "Todd Heap",
+    "RT": 88,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2021,
+    "PLAYER": "Mark Andrews",
+    "RT": 88,
+    "TEAM": "Ravens",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2014,
+    "PLAYER": "Steve Smith",
+    "RT": 87,
+    "TEAM": "Ravens",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2019,
+    "PLAYER": "Lamar Jackson",
+    "RT": 86,
+    "TEAM": "Ravens",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2021,
+    "PLAYER": "Latavious Murray",
+    "RT": 86,
+    "TEAM": "Ravens",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2024,
+    "PLAYER": "Derrick Henry",
+    "RT": 86,
+    "TEAM": "Ravens",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2003,
+    "PLAYER": "Jamal Lewis",
+    "RT": 85,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2009,
+    "PLAYER": "Ray Rice",
+    "RT": 85,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2019,
+    "PLAYER": "Mark Andrews",
+    "RT": 85,
+    "TEAM": "Ravens",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2019,
+    "PLAYER": "Mark Andrews",
+    "RT": 85,
+    "TEAM": "Ravens",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2000,
+    "PLAYER": "Priest Holmes",
+    "RT": 84,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1998,
+    "PLAYER": "Priest Holmes",
+    "RT": 84,
+    "TEAM": "Ravens",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2010,
+    "PLAYER": "Anquan Boldin",
+    "RT": 83,
+    "TEAM": "Ravens",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2009,
+    "PLAYER": "Derrick Mason",
+    "RT": 82,
+    "TEAM": "Ravens",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1987,
+    "PLAYER": "Gary Clark",
+    "RT": 89,
+    "TEAM": "Redskins",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1994,
+    "PLAYER": "Henry Ellard",
+    "RT": 88,
+    "TEAM": "Redskins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1966,
+    "PLAYER": "Sonny Jurgensen",
+    "RT": 87,
+    "TEAM": "Redskins",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1997,
+    "PLAYER": "Terry Allen",
+    "RT": 86,
+    "TEAM": "Redskins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1996,
+    "PLAYER": "Terry Allen",
+    "RT": 86,
+    "TEAM": "Redskins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2018,
+    "PLAYER": "Adrian Peterson",
+    "RT": 84,
+    "TEAM": "Redskins",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Art Monk",
+    "RT": 84,
+    "TEAM": "Redskins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2024,
+    "PLAYER": "Terry McLaurin",
+    "RT": 82,
+    "TEAM": "Redskins",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2010,
+    "PLAYER": "Santana Moss",
+    "RT": 81,
+    "TEAM": "Redskins",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1968,
+    "PLAYER": "Charley Taylor",
+    "RT": 80,
+    "TEAM": "Redskins",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2001,
+    "PLAYER": "Marshall Faulk",
+    "RT": 97,
+    "TEAM": "Rams",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2003,
+    "PLAYER": "Torry Holt",
+    "RT": 95,
+    "TEAM": "Rams",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1973,
+    "PLAYER": "Harold Jackson",
+    "RT": 95,
+    "TEAM": "Rams",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1983,
+    "PLAYER": "Eric Dickerson",
+    "RT": 94,
+    "TEAM": "Rams",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2017,
+    "PLAYER": "Todd Gurley",
+    "RT": 93,
+    "TEAM": "Rams",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2021,
+    "PLAYER": "Cooper Kupp",
+    "RT": 93,
+    "TEAM": "Rams",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1995,
+    "PLAYER": "Isaac Bruce",
+    "RT": 91,
+    "TEAM": "Rams",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2019,
+    "PLAYER": "Cooper Kupp",
+    "RT": 90,
+    "TEAM": "Rams",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2001,
+    "PLAYER": "Kurt Warner",
+    "RT": 89,
+    "TEAM": "Rams",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1999,
+    "PLAYER": "Kurt Warner",
+    "RT": 89,
+    "TEAM": "Rams",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2021,
+    "PLAYER": "Matthew Stafford",
+    "RT": 88,
+    "TEAM": "Rams",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2006,
+    "PLAYER": "Steven Jackson",
+    "RT": 87,
+    "TEAM": "Rams",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1999,
+    "PLAYER": "Torry Holt",
+    "RT": 86,
+    "TEAM": "Rams",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2011,
+    "PLAYER": "Steven Jackson",
+    "RT": 81,
+    "TEAM": "Rams",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2013,
+    "PLAYER": "Seahawks",
+    "RT": 96,
+    "TEAM": "Seahawks",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2005,
+    "PLAYER": "Shaun Alexander",
+    "RT": 94,
+    "TEAM": "Seahawks",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1981,
+    "PLAYER": "Steve Largent",
+    "RT": 94,
+    "TEAM": "Seahawks",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Steve Largent",
+    "RT": 94,
+    "TEAM": "Seahawks",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1978,
+    "PLAYER": "Steve Largent",
+    "RT": 93,
+    "TEAM": "Seahawks",
+    "ERA": "70s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2025,
+    "PLAYER": "Seahawks",
+    "RT": 90,
+    "TEAM": "Seahawks",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2017,
+    "PLAYER": "Russell Wilson",
+    "RT": 89,
+    "TEAM": "Seahawks",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1986,
+    "PLAYER": "Curt Warner",
+    "RT": 84,
+    "TEAM": "Seahawks",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "Russell Wilson",
+    "RT": 83,
+    "TEAM": "Seahawks",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1978,
+    "PLAYER": "Jim Zorn",
+    "RT": 82,
+    "TEAM": "Seahawks",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1984,
+    "PLAYER": "Dave Krieg",
+    "RT": 82,
+    "TEAM": "Seahawks",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "Tyler Lockett",
+    "RT": 81,
+    "TEAM": "Seahawks",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1983,
+    "PLAYER": "Charle Young",
+    "RT": 80,
+    "TEAM": "Seahawks",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1992,
+    "PLAYER": "Saints",
+    "RT": 96,
+    "TEAM": "Saints",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2020,
+    "PLAYER": "Alvin Kamara",
+    "RT": 92,
+    "TEAM": "Saints",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1979,
+    "PLAYER": "Wes Chandler",
+    "RT": 92,
+    "TEAM": "Saints",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1980,
+    "PLAYER": "Wes Chandler",
+    "RT": 92,
+    "TEAM": "Saints",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2011,
+    "PLAYER": "Drew Brees",
+    "RT": 91,
+    "TEAM": "Saints",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2019,
+    "PLAYER": "Michael Thomas",
+    "RT": 91,
+    "TEAM": "Saints",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2008,
+    "PLAYER": "Drew Brees",
+    "RT": 90,
+    "TEAM": "Saints",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2017,
+    "PLAYER": "Alvin Kamara",
+    "RT": 89,
+    "TEAM": "Saints",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2010,
+    "PLAYER": "Jeremy Shockey",
+    "RT": 88,
+    "TEAM": "Saints",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2011,
+    "PLAYER": "Jimmy Graham",
+    "RT": 88,
+    "TEAM": "Saints",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1977,
+    "PLAYER": "Henry Childs",
+    "RT": 85,
+    "TEAM": "Saints",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1989,
+    "PLAYER": "Dalton Hilliard",
+    "RT": 84,
+    "TEAM": "Saints",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1995,
+    "PLAYER": "Wesley Walls",
+    "RT": 84,
+    "TEAM": "Saints",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2020,
+    "PLAYER": "Drew Brees",
+    "RT": 81,
+    "TEAM": "Saints",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1992,
+    "PLAYER": "Eric Martin",
+    "RT": 81,
+    "TEAM": "Saints",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1976,
+    "PLAYER": "Steelers",
+    "RT": 99,
+    "TEAM": "Steelers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1972,
+    "PLAYER": "Steelers",
+    "RT": 99,
+    "TEAM": "Steelers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2014,
+    "PLAYER": "Antonio Brown",
+    "RT": 97,
+    "TEAM": "Steelers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2008,
+    "PLAYER": "Steelers",
+    "RT": 94,
+    "TEAM": "Steelers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2010,
+    "PLAYER": "Steelers",
+    "RT": 94,
+    "TEAM": "Steelers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2002,
+    "PLAYER": "Hines Ward",
+    "RT": 89,
+    "TEAM": "Steelers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2014,
+    "PLAYER": "Le'Veon Bell",
+    "RT": 89,
+    "TEAM": "Steelers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WF",
+    "YEAR": 1979,
+    "PLAYER": "John Stallworth",
+    "RT": 89,
+    "TEAM": "Steelers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1978,
+    "PLAYER": "Lynn Swann",
+    "RT": 87,
+    "TEAM": "Steelers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2010,
+    "PLAYER": "Mike Wallace",
+    "RT": 86,
+    "TEAM": "Steelers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1977,
+    "PLAYER": "Terry Bradshaw",
+    "RT": 86,
+    "TEAM": "Steelers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1999,
+    "PLAYER": "Hines Ward",
+    "RT": 84,
+    "TEAM": "Steelers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1993,
+    "PLAYER": "Eric Green",
+    "RT": 84,
+    "TEAM": "Steelers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2007,
+    "PLAYER": "Ben Roethlisberger",
+    "RT": 83,
+    "TEAM": "Steelers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1975,
+    "PLAYER": "Franco Harris",
+    "RT": 82,
+    "TEAM": "Steelers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2018,
+    "PLAYER": "Ben Roethlisberger",
+    "RT": 80,
+    "TEAM": "Steelers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RS",
+    "YEAR": 2020,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Steelers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RS",
+    "YEAR": 1960,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Steelers",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1997,
+    "PLAYER": "Jerome Bettis",
+    "RT": 80,
+    "TEAM": "Steelers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2007,
+    "PLAYER": "Tom Brady",
+    "RT": 99,
+    "TEAM": "Patriots",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2011,
+    "PLAYER": "Tom Brady",
+    "RT": 98,
+    "TEAM": "Patriots",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2007,
+    "PLAYER": "Randy Moss",
+    "RT": 97,
+    "TEAM": "Patriots",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1994,
+    "PLAYER": "Ben Coates",
+    "RT": 94,
+    "TEAM": "Patriots",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2006,
+    "PLAYER": "Patriots",
+    "RT": 90,
+    "TEAM": "Patriots",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2006,
+    "PLAYER": "Patriots",
+    "RT": 90,
+    "TEAM": "Patriots",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1986,
+    "PLAYER": "Stanley Morgan",
+    "RT": 90,
+    "TEAM": "Patriots",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1996,
+    "PLAYER": "Drew Bledsoe",
+    "RT": 85,
+    "TEAM": "Patriots",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1991,
+    "PLAYER": "Marv Cook",
+    "RT": 83,
+    "TEAM": "Patriots",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1995,
+    "PLAYER": "Curtis Martin",
+    "RT": 82,
+    "TEAM": "Patriots",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1983,
+    "PLAYER": "Steve Grogan",
+    "RT": 81,
+    "TEAM": "Patriots",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1960,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Patriots",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Irving Fryar",
+    "RT": 80,
+    "TEAM": "Patriots",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2019,
+    "PLAYER": "Christian McCaffery",
+    "RT": 95,
+    "TEAM": "Panthers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2013,
+    "PLAYER": "Panthers",
+    "RT": 94,
+    "TEAM": "Panthers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Steve Smith",
+    "RT": 93,
+    "TEAM": "Panthers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1996,
+    "PLAYER": "Panthers",
+    "RT": 92,
+    "TEAM": "Panthers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2015,
+    "PLAYER": "Cam Newton",
+    "RT": 90,
+    "TEAM": "Panthers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2011,
+    "PLAYER": "Steve Smith",
+    "RT": 90,
+    "TEAM": "Panthers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1999,
+    "PLAYER": "Wesley Walker",
+    "RT": 90,
+    "TEAM": "Panthers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2021,
+    "PLAYER": "Christian McCaffery",
+    "RT": 86,
+    "TEAM": "Panthers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1999,
+    "PLAYER": "Muhsin Muhammad",
+    "RT": 85,
+    "TEAM": "Panthers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1999,
+    "PLAYER": "Steve Beuerlein (Bono 58)",
+    "RT": 80,
+    "TEAM": "Panthers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1962,
+    "PLAYER": "Packers",
+    "RT": 98,
+    "TEAM": "Packers",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1992,
+    "PLAYER": "Sterling Sharpe",
+    "RT": 98,
+    "TEAM": "Packers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1996,
+    "PLAYER": "Brett Farve",
+    "RT": 96,
+    "TEAM": "Packers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2011,
+    "PLAYER": "Aaron Rodgers",
+    "RT": 95,
+    "TEAM": "Packers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2001,
+    "PLAYER": "Brett Farve",
+    "RT": 94,
+    "TEAM": "Packers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2018,
+    "PLAYER": "Devante Adams",
+    "RT": 94,
+    "TEAM": "Packers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2010,
+    "PLAYER": "Packers",
+    "RT": 94,
+    "TEAM": "Packers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "Devante Adams",
+    "RT": 94,
+    "TEAM": "Packers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1989,
+    "PLAYER": "Sterling Sharpe",
+    "RT": 94,
+    "TEAM": "Packers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1996,
+    "PLAYER": "Packers",
+    "RT": 93,
+    "TEAM": "Packers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2016,
+    "PLAYER": "Jordy Nelson",
+    "RT": 91,
+    "TEAM": "Packers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2020,
+    "PLAYER": "Aaron Rodgers",
+    "RT": 90,
+    "TEAM": "Packers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1983,
+    "PLAYER": "John Jefferson",
+    "RT": 90,
+    "TEAM": "Packers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1996,
+    "PLAYER": "Keith Jackson",
+    "RT": 85,
+    "TEAM": "Packers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2010,
+    "PLAYER": "Greg Jennings",
+    "RT": 83,
+    "TEAM": "Packers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1983,
+    "PLAYER": "Paul Coffman",
+    "RT": 82,
+    "TEAM": "Packers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2019,
+    "PLAYER": "Aaron Jones",
+    "RT": 81,
+    "TEAM": "Packers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2020,
+    "PLAYER": "Aaron Jones (Williams 63)",
+    "RT": 81,
+    "TEAM": "Packers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1997,
+    "PLAYER": "Dorsey Levens",
+    "RT": 80,
+    "TEAM": "Packers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1991,
+    "PLAYER": "Barry Sanders",
+    "RT": 99,
+    "TEAM": "Lions",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2008,
+    "PLAYER": "Calvin Johnson",
+    "RT": 95,
+    "TEAM": "Lions",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1962,
+    "PLAYER": "Lions",
+    "RT": 95,
+    "TEAM": "Lions",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1995,
+    "PLAYER": "Herman Moore",
+    "RT": 91,
+    "TEAM": "Lions",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2024,
+    "PLAYER": "Jahmyr Gibbs",
+    "RT": 84,
+    "TEAM": "Lions",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2023,
+    "PLAYER": "Amon-Ra St. Brown",
+    "RT": 83,
+    "TEAM": "Lions",
+    "ERA": "20s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2009,
+    "PLAYER": "Jets",
+    "RT": 93,
+    "TEAM": "Jets",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1972,
+    "PLAYER": "Rich Caster",
+    "RT": 91,
+    "TEAM": "Jets",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2010,
+    "PLAYER": "LaDainian Tomlinson",
+    "RT": 88,
+    "TEAM": "Jets",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2015,
+    "PLAYER": "Brandon Marshall (Decker 79)",
+    "RT": 88,
+    "TEAM": "Jets",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1967,
+    "PLAYER": "Joe Namath",
+    "RT": 87,
+    "TEAM": "Jets",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2008,
+    "PLAYER": "Brett Farve",
+    "RT": 86,
+    "TEAM": "Jets",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1964,
+    "PLAYER": "Don Maynard (Evans, Lawson 34)",
+    "RT": 85,
+    "TEAM": "Jets",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1994,
+    "PLAYER": "Rob Moore",
+    "RT": 85,
+    "TEAM": "Jets",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2004,
+    "PLAYER": "Curtis Martin",
+    "RT": 84,
+    "TEAM": "Jets",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2003,
+    "PLAYER": "Santana Moss",
+    "RT": 84,
+    "TEAM": "Jets",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1998,
+    "PLAYER": "Keyshawn Johnson (Chrebet)",
+    "RT": 84,
+    "TEAM": "Jets",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1993,
+    "PLAYER": "Boomer Esiason",
+    "RT": 81,
+    "TEAM": "Jets",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2014,
+    "PLAYER": "Chris Johnson",
+    "RT": 80,
+    "TEAM": "Jets",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1984,
+    "PLAYER": "Dan Marino",
+    "RT": 98,
+    "TEAM": "Dolphins",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1973,
+    "PLAYER": "Dolphins",
+    "RT": 97,
+    "TEAM": "Dolphins",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1984,
+    "PLAYER": "Mark Clayton",
+    "RT": 96,
+    "TEAM": "Dolphins",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1984,
+    "PLAYER": "Mark Clayton",
+    "RT": 96,
+    "TEAM": "Dolphins",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1994,
+    "PLAYER": "Dan Marino",
+    "RT": 96,
+    "TEAM": "Dolphins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WF",
+    "YEAR": 2023,
+    "PLAYER": "Tyreek Hill",
+    "RT": 94,
+    "TEAM": "Dolphins",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1977,
+    "PLAYER": "Nat Moore",
+    "RT": 93,
+    "TEAM": "Dolphins",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Mark Clayton",
+    "RT": 92,
+    "TEAM": "Dolphins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1998,
+    "PLAYER": "Dolphins",
+    "RT": 90,
+    "TEAM": "Dolphins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1992,
+    "PLAYER": "Keith Jackson",
+    "RT": 88,
+    "TEAM": "Dolphins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2011,
+    "PLAYER": "Brandon Marshall",
+    "RT": 86,
+    "TEAM": "Dolphins",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2017,
+    "PLAYER": "Jarvis Landry",
+    "RT": 84,
+    "TEAM": "Dolphins",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2002,
+    "PLAYER": "Ricky Williams",
+    "RT": 83,
+    "TEAM": "Dolphins",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2002,
+    "PLAYER": "Ricky Williams",
+    "RT": 83,
+    "TEAM": "Dolphins",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1968,
+    "PLAYER": "Bob Griese",
+    "RT": 83,
+    "TEAM": "Dolphins",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Chris Chambers",
+    "RT": 81,
+    "TEAM": "Dolphins",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1999,
+    "PLAYER": "Tony Martin",
+    "RT": 81,
+    "TEAM": "Dolphins",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1973,
+    "PLAYER": "Harold Carmichael",
+    "RT": 97,
+    "TEAM": "Eagles",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1973,
+    "PLAYER": "Harold Carmichael",
+    "RT": 97,
+    "TEAM": "Eagles",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1990,
+    "PLAYER": "Randall Cunningham",
+    "RT": 97,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2004,
+    "PLAYER": "Terrell Owens",
+    "RT": 89,
+    "TEAM": "Eagles",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2011,
+    "PLAYER": "LeSean McCoy",
+    "RT": 89,
+    "TEAM": "Eagles",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1973,
+    "PLAYER": "Charlie Young",
+    "RT": 88,
+    "TEAM": "Eagles",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1990,
+    "PLAYER": "Keith Jackson (Shuler)",
+    "RT": 88,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2010,
+    "PLAYER": "Michael Vick",
+    "RT": 86,
+    "TEAM": "Eagles",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2024,
+    "PLAYER": "Saquon Barkley",
+    "RT": 86,
+    "TEAM": "Eagles",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2024,
+    "PLAYER": "Saquon Barkley",
+    "RT": 86,
+    "TEAM": "Eagles",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1993,
+    "PLAYER": "Herschel Walker",
+    "RT": 86,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1979,
+    "PLAYER": "Wilbert Montgomery",
+    "RT": 85,
+    "TEAM": "Eagles",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1973,
+    "PLAYER": "Roman Gabriel",
+    "RT": 85,
+    "TEAM": "Eagles",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2013,
+    "PLAYER": "DeSean Jackson",
+    "RT": 84,
+    "TEAM": "Eagles",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2018,
+    "PLAYER": "Zach Ertz",
+    "RT": 84,
+    "TEAM": "Eagles",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2022,
+    "PLAYER": "AJ Brown (Pascal)",
+    "RT": 84,
+    "TEAM": "Eagles",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1996,
+    "PLAYER": "Ricky Watters",
+    "RT": 84,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1993,
+    "PLAYER": "Mark Bavaro",
+    "RT": 84,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2023,
+    "PLAYER": "Jalen Hurts",
+    "RT": 83,
+    "TEAM": "Eagles",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1996,
+    "PLAYER": "Irving Fryar",
+    "RT": 83,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1992,
+    "PLAYER": "Fred Barett",
+    "RT": 80,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Roy Green",
+    "RT": 80,
+    "TEAM": "Eagles",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2012,
+    "PLAYER": "Tony Gonzalez",
+    "RT": 94,
+    "TEAM": "Falcons",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1993,
+    "PLAYER": "Andre Rison",
+    "RT": 94,
+    "TEAM": "Falcons",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1981,
+    "PLAYER": "Alfred Jenkins",
+    "RT": 91,
+    "TEAM": "Falcons",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2009,
+    "PLAYER": "Tony Gonzalez",
+    "RT": 89,
+    "TEAM": "Falcons",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2008,
+    "PLAYER": "Roddy White",
+    "RT": 88,
+    "TEAM": "Falcons",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1981,
+    "PLAYER": "William Andrews",
+    "RT": 88,
+    "TEAM": "Falcons",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2006,
+    "PLAYER": "Michael Vick",
+    "RT": 86,
+    "TEAM": "Falcons",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1994,
+    "PLAYER": "Terance Mathis",
+    "RT": 86,
+    "TEAM": "Falcons",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2020,
+    "PLAYER": "Todd Gurley",
+    "RT": 84,
+    "TEAM": "Falcons",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "Julio Jones",
+    "RT": 83,
+    "TEAM": "Falcons",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1998,
+    "PLAYER": "Jamal Anderson",
+    "RT": 82,
+    "TEAM": "Falcons",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1998,
+    "PLAYER": "Tony Martin",
+    "RT": 81,
+    "TEAM": "Falcons",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1980,
+    "PLAYER": "Steve Bartkowski",
+    "RT": 80,
+    "TEAM": "Falcons",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Michael Haynes",
+    "RT": 80,
+    "TEAM": "Falcons",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1990,
+    "PLAYER": "Giants",
+    "RT": 96,
+    "TEAM": "Giants",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1987,
+    "PLAYER": "Mark Bavaro",
+    "RT": 92,
+    "TEAM": "Giants",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2004,
+    "PLAYER": "Tiki Barber",
+    "RT": 90,
+    "TEAM": "Giants",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2018,
+    "PLAYER": "Saquon Barkley",
+    "RT": 87,
+    "TEAM": "Giants",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2016,
+    "PLAYER": "Odell Beckham",
+    "RT": 86,
+    "TEAM": "Giants",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2022,
+    "PLAYER": "Saquon Barkley",
+    "RT": 85,
+    "TEAM": "Giants",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Plaxico Burress",
+    "RT": 84,
+    "TEAM": "Giants",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2011,
+    "PLAYER": "Victor Cruz",
+    "RT": 84,
+    "TEAM": "Giants",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1962,
+    "PLAYER": "YA Tittle",
+    "RT": 83,
+    "TEAM": "Giants",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1968,
+    "PLAYER": "Fran Tarkenton",
+    "RT": 83,
+    "TEAM": "Giants",
+    "ERA": "60s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2002,
+    "PLAYER": "Jeremy Shockey",
+    "RT": 82,
+    "TEAM": "Giants",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1999,
+    "PLAYER": "Jags",
+    "RT": 92,
+    "TEAM": "Jags",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2004,
+    "PLAYER": "Jags",
+    "RT": 90,
+    "TEAM": "Jags",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1999,
+    "PLAYER": "Jimmy Smith",
+    "RT": 88,
+    "TEAM": "Jags",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2001,
+    "PLAYER": "Jimmy Smith",
+    "RT": 87,
+    "TEAM": "Jags",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2009,
+    "PLAYER": "Maurice Jones-Drew",
+    "RT": 84,
+    "TEAM": "Jags",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2011,
+    "PLAYER": "Maurice Jones-Drew",
+    "RT": 83,
+    "TEAM": "Jags",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1996,
+    "PLAYER": "Mark Brunell",
+    "RT": 83,
+    "TEAM": "Jags",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2015,
+    "PLAYER": "Allen Robinson",
+    "RT": 81,
+    "TEAM": "Jags",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2003,
+    "PLAYER": "Fred Taylor",
+    "RT": 80,
+    "TEAM": "Jags",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2023,
+    "PLAYER": "Evan Engram",
+    "RT": 80,
+    "TEAM": "Jags",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1995,
+    "PLAYER": "Emmitt Smith",
+    "RT": 98,
+    "TEAM": "Cowboys",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1977,
+    "PLAYER": "Roger Staubach",
+    "RT": 94,
+    "TEAM": "Cowboys",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Michael Irving",
+    "RT": 94,
+    "TEAM": "Cowboys",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2023,
+    "PLAYER": "CeeDee Lamb",
+    "RT": 93,
+    "TEAM": "Cowboys",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2007,
+    "PLAYER": "Terrell Owens",
+    "RT": 92,
+    "TEAM": "Cowboys",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2009,
+    "PLAYER": "Cowboys",
+    "RT": 91,
+    "TEAM": "Cowboys",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1974,
+    "PLAYER": "Drew Pearson",
+    "RT": 91,
+    "TEAM": "Cowboys",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2007,
+    "PLAYER": "Jason Witten",
+    "RT": 90,
+    "TEAM": "Cowboys",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1987,
+    "PLAYER": "Herschel Walker",
+    "RT": 90,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2000,
+    "PLAYER": "Emmitt Smith",
+    "RT": 89,
+    "TEAM": "Cowboys",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2014,
+    "PLAYER": "DeMarco Murry",
+    "RT": 89,
+    "TEAM": "Cowboys",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2010,
+    "PLAYER": "Jason Witten",
+    "RT": 89,
+    "TEAM": "Cowboys",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2014,
+    "PLAYER": "Dez Bryant",
+    "RT": 87,
+    "TEAM": "Cowboys",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2016,
+    "PLAYER": "Ezekiel Elliot",
+    "RT": 86,
+    "TEAM": "Cowboys",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1980,
+    "PLAYER": "Tony Hill",
+    "RT": 85,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1980,
+    "PLAYER": "Tony Hill",
+    "RT": 85,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2000,
+    "PLAYER": "Randall Cunningham",
+    "RT": 84,
+    "TEAM": "Cowboys",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1967,
+    "PLAYER": "Bob Hayes",
+    "RT": 84,
+    "TEAM": "Cowboys",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2019,
+    "PLAYER": "Dak Prescott",
+    "RT": 83,
+    "TEAM": "Cowboys",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2011,
+    "PLAYER": "Tony Romo",
+    "RT": 83,
+    "TEAM": "Cowboys",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1985,
+    "PLAYER": "Tony Dorsett",
+    "RT": 83,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1983,
+    "PLAYER": "Danny White",
+    "RT": 83,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1968,
+    "PLAYER": "Cowboys",
+    "RT": 81,
+    "TEAM": "Cowboys",
+    "ERA": "60s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1985,
+    "PLAYER": "Doug Cosbie",
+    "RT": 81,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1985,
+    "PLAYER": "Doug Cosbie",
+    "RT": 81,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1983,
+    "PLAYER": "Danny White",
+    "RT": 81,
+    "TEAM": "Cowboys",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2009,
+    "PLAYER": "Miles Austin (Williams 72)",
+    "RT": 80,
+    "TEAM": "Cowboys",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1968,
+    "PLAYER": "Colts",
+    "RT": 98,
+    "TEAM": "Colts",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2002,
+    "PLAYER": "Marvin Harrison",
+    "RT": 97,
+    "TEAM": "Colts",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2006,
+    "PLAYER": "Peyton Manning",
+    "RT": 96,
+    "TEAM": "Colts",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1971,
+    "PLAYER": "Colts",
+    "RT": 96,
+    "TEAM": "Colts",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1998,
+    "PLAYER": "Marshall Faulk",
+    "RT": 96,
+    "TEAM": "Colts",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1999,
+    "PLAYER": "Marvin Harrison",
+    "RT": 96,
+    "TEAM": "Colts",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1964,
+    "PLAYER": "Johnny Unitas",
+    "RT": 95,
+    "TEAM": "Colts",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1988,
+    "PLAYER": "Eric Dickerson",
+    "RT": 94,
+    "TEAM": "Colts",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1976,
+    "PLAYER": "Bert Jones",
+    "RT": 91,
+    "TEAM": "Colts",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2000,
+    "PLAYER": "Edgerrin James",
+    "RT": 90,
+    "TEAM": "Colts",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2010,
+    "PLAYER": "Payton Manning",
+    "RT": 90,
+    "TEAM": "Colts",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1999,
+    "PLAYER": "Peyton Manning",
+    "RT": 90,
+    "TEAM": "Colts",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1990,
+    "PLAYER": "Peyton Manning",
+    "RT": 90,
+    "TEAM": "Colts",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1975,
+    "PLAYER": "Lydell Mitchell",
+    "RT": 89,
+    "TEAM": "Colts",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2007,
+    "PLAYER": "Reggie Wayne",
+    "RT": 88,
+    "TEAM": "Colts",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2021,
+    "PLAYER": "Jonathan Taylor",
+    "RT": 88,
+    "TEAM": "Colts",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2009,
+    "PLAYER": "Dallas Clark",
+    "RT": 87,
+    "TEAM": "Colts",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2010,
+    "PLAYER": "Reggie Wayne",
+    "RT": 87,
+    "TEAM": "Colts",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2014,
+    "PLAYER": "Andrew Luck",
+    "RT": 87,
+    "TEAM": "Colts",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1976,
+    "PLAYER": "Roger Carr",
+    "RT": 87,
+    "TEAM": "Colts",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1963,
+    "PLAYER": "Lenny Moore",
+    "RT": 85,
+    "TEAM": "Colts",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1963,
+    "PLAYER": "Raymond Berry",
+    "RT": 85,
+    "TEAM": "Colts",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1991,
+    "PLAYER": "Eric Dickerson",
+    "RT": 85,
+    "TEAM": "Colts",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2015,
+    "PLAYER": "Andre Johnson",
+    "RT": 82,
+    "TEAM": "Colts",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1977,
+    "PLAYER": "Raymond Chester",
+    "RT": 81,
+    "TEAM": "Colts",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2000,
+    "PLAYER": "Tony Gonsalez",
+    "RT": 97,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1968,
+    "PLAYER": "Chiefs",
+    "RT": 97,
+    "TEAM": "Chiefs",
+    "ERA": "60s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1997,
+    "PLAYER": "Chiefs",
+    "RT": 97,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2018,
+    "PLAYER": "Travis Kelce",
+    "RT": 96,
+    "TEAM": "Chiefs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2018,
+    "PLAYER": "Tyreek Hill",
+    "RT": 96,
+    "TEAM": "Chiefs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2022,
+    "PLAYER": "Travis Kelce",
+    "RT": 96,
+    "TEAM": "Chiefs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2022,
+    "PLAYER": "Patrick Mahomes",
+    "RT": 95,
+    "TEAM": "Chiefs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1999,
+    "PLAYER": "Tony Gonzalez",
+    "RT": 95,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "Tyreek Hill",
+    "RT": 94,
+    "TEAM": "Chiefs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2023,
+    "PLAYER": "Tyreek Hill",
+    "RT": 94,
+    "TEAM": "Chiefs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2003,
+    "PLAYER": "Priest Holmes",
+    "RT": 93,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2013,
+    "PLAYER": "Jamaal Charles",
+    "RT": 92,
+    "TEAM": "Chiefs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1993,
+    "PLAYER": "Marcus Allen",
+    "RT": 91,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1997,
+    "PLAYER": "Andre Rison",
+    "RT": 89,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1997,
+    "PLAYER": "Andre Rison",
+    "RT": 89,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2018,
+    "PLAYER": "Patrick Mahomes",
+    "RT": 87,
+    "TEAM": "Chiefs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1983,
+    "PLAYER": "Carlos Carson",
+    "RT": 86,
+    "TEAM": "Chiefs",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2009,
+    "PLAYER": "Jamaal Charles",
+    "RT": 85,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1965,
+    "PLAYER": "Len Dawson (Beathard 47)",
+    "RT": 85,
+    "TEAM": "Chiefs",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1994,
+    "PLAYER": "Joe Montana",
+    "RT": 85,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1994,
+    "PLAYER": "Joe Montana",
+    "RT": 85,
+    "TEAM": "Chiefs",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2005,
+    "PLAYER": "Larry Johnson",
+    "RT": 84,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2024,
+    "PLAYER": "DeAndre Hopkins",
+    "RT": 82,
+    "TEAM": "Chiefs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2008,
+    "PLAYER": "Dwayne Bowe",
+    "RT": 81,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2003,
+    "PLAYER": "Trent Green",
+    "RT": 81,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1981,
+    "PLAYER": "JT Smith",
+    "RT": 81,
+    "TEAM": "Chiefs",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1985,
+    "PLAYER": "Stephone Paige",
+    "RT": 81,
+    "TEAM": "Chiefs",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2000,
+    "PLAYER": "Derrick Alexander (Morris 61)",
+    "RT": 80,
+    "TEAM": "Chiefs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2006,
+    "PLAYER": "LaDainian Tomlinson",
+    "RT": 98,
+    "TEAM": "Chargers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1961,
+    "PLAYER": "Chargers",
+    "RT": 96,
+    "TEAM": "Chargers",
+    "ERA": "60s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2005,
+    "PLAYER": "Antonio Gates",
+    "RT": 93,
+    "TEAM": "Chargers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1978,
+    "PLAYER": "John Jefferson",
+    "RT": 93,
+    "TEAM": "Chargers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2010,
+    "PLAYER": "Antonio Gates",
+    "RT": 91,
+    "TEAM": "Chargers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1965,
+    "PLAYER": "Lance Alworth",
+    "RT": 89,
+    "TEAM": "Chargers",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1979,
+    "PLAYER": "Dan Fouts",
+    "RT": 89,
+    "TEAM": "Chargers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1979,
+    "PLAYER": "Chargers",
+    "RT": 89,
+    "TEAM": "Chargers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1996,
+    "PLAYER": "Tony Martin",
+    "RT": 87,
+    "TEAM": "Chargers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2005,
+    "PLAYER": "Drew Brees",
+    "RT": 86,
+    "TEAM": "Chargers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2017,
+    "PLAYER": "Keenan Allen",
+    "RT": 86,
+    "TEAM": "Chargers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1992,
+    "PLAYER": "Anthony Miller",
+    "RT": 84,
+    "TEAM": "Chargers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2019,
+    "PLAYER": "Austin Ekeler",
+    "RT": 83,
+    "TEAM": "Chargers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2024,
+    "PLAYER": "Chargers",
+    "RT": 83,
+    "TEAM": "Chargers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1979,
+    "PLAYER": "Kellen Winslow",
+    "RT": 83,
+    "TEAM": "Chargers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2010,
+    "PLAYER": "Philip Rivers",
+    "RT": 82,
+    "TEAM": "Chargers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1978,
+    "PLAYER": "Lydell Mitchell",
+    "RT": 81,
+    "TEAM": "Chargers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2009,
+    "PLAYER": "Vincent Jackson",
+    "RT": 80,
+    "TEAM": "Chargers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2002,
+    "PLAYER": "Bucs",
+    "RT": 97,
+    "TEAM": "Bucs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2021,
+    "PLAYER": "Tom Brady",
+    "RT": 92,
+    "TEAM": "Bucs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2016,
+    "PLAYER": "Mike Evans",
+    "RT": 88,
+    "TEAM": "Bucs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2016,
+    "PLAYER": "Mike Evans",
+    "RT": 88,
+    "TEAM": "Bucs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2023,
+    "PLAYER": "Mike Evans",
+    "RT": 87,
+    "TEAM": "Bucs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2021,
+    "PLAYER": "Rob Gronkowski (Brate 64)",
+    "RT": 87,
+    "TEAM": "Bucs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1984,
+    "PLAYER": "James Wilder",
+    "RT": 87,
+    "TEAM": "Bucs",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Joey Galloway",
+    "RT": 83,
+    "TEAM": "Bucs",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1981,
+    "PLAYER": "Kenin House",
+    "RT": 83,
+    "TEAM": "Bucs",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1989,
+    "PLAYER": "Mark Carrier",
+    "RT": 83,
+    "TEAM": "Bucs",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2021,
+    "PLAYER": "Chris Godwin",
+    "RT": 82,
+    "TEAM": "Bucs",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2012,
+    "PLAYER": "Doug Martin",
+    "RT": 80,
+    "TEAM": "Bucs",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2008,
+    "PLAYER": "Larry Fitzgerald",
+    "RT": 93,
+    "TEAM": "Cardinals",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1983,
+    "PLAYER": "Roy Green",
+    "RT": 92,
+    "TEAM": "Cardinals",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "DeAndre Hopkins",
+    "RT": 91,
+    "TEAM": "Cardinals",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1975,
+    "PLAYER": "Mel Gary",
+    "RT": 91,
+    "TEAM": "Cardinals",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2024,
+    "PLAYER": "Trey McBride",
+    "RT": 85,
+    "TEAM": "Cardinals",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1974,
+    "PLAYER": "Jim Hart",
+    "RT": 82,
+    "TEAM": "Cardinals",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1970,
+    "PLAYER": "MacArthur Lane",
+    "RT": 80,
+    "TEAM": "Cardinals",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1962,
+    "PLAYER": "Jim Brown",
+    "RT": 98,
+    "TEAM": "Browns",
+    "ERA": "60s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1994,
+    "PLAYER": "Browns",
+    "RT": 93,
+    "TEAM": "Browns",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1984,
+    "PLAYER": "Ozzie Newsome",
+    "RT": 89,
+    "TEAM": "Browns",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1966,
+    "PLAYER": "Paul Warfield",
+    "RT": 87,
+    "TEAM": "Browns",
+    "ERA": "60s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1979,
+    "PLAYER": "Ozzie Newsome",
+    "RT": 87,
+    "TEAM": "Browns",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1976,
+    "PLAYER": "Paul Warfield",
+    "RT": 86,
+    "TEAM": "Browns",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1995,
+    "PLAYER": "Andre Rison",
+    "RT": 84,
+    "TEAM": "Browns",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1966,
+    "PLAYER": "Leroy Kelly",
+    "RT": 83,
+    "TEAM": "Browns",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1980,
+    "PLAYER": "Brian Sipe",
+    "RT": 83,
+    "TEAM": "Browns",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1992,
+    "PLAYER": "Mark Bavaro",
+    "RT": 81,
+    "TEAM": "Browns",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2019,
+    "PLAYER": "Jarvis Landry",
+    "RT": 80,
+    "TEAM": "Browns",
+    "ERA": "10s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1977,
+    "PLAYER": "Broncos",
+    "RT": 98,
+    "TEAM": "Broncos",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1996,
+    "PLAYER": "Shannon Sharpe",
+    "RT": 95,
+    "TEAM": "Broncos",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2013,
+    "PLAYER": "Peyton Manning",
+    "RT": 94,
+    "TEAM": "Broncos",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2003,
+    "PLAYER": "Shannon Sharpe",
+    "RT": 92,
+    "TEAM": "Broncos",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1984,
+    "PLAYER": "Broncos",
+    "RT": 92,
+    "TEAM": "Broncos",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1998,
+    "PLAYER": "Terrell Davis",
+    "RT": 92,
+    "TEAM": "Broncos",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2013,
+    "PLAYER": "Demaryius Thomas",
+    "RT": 91,
+    "TEAM": "Broncos",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1993,
+    "PLAYER": "John Elway",
+    "RT": 91,
+    "TEAM": "Broncos",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2000,
+    "PLAYER": "Rod Smith",
+    "RT": 90,
+    "TEAM": "Broncos",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1989,
+    "PLAYER": "Broncos",
+    "RT": 90,
+    "TEAM": "Broncos",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1987,
+    "PLAYER": "John Elway",
+    "RT": 89,
+    "TEAM": "Broncos",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1981,
+    "PLAYER": "Steve Watson",
+    "RT": 89,
+    "TEAM": "Broncos",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1997,
+    "PLAYER": "Rod Smith",
+    "RT": 87,
+    "TEAM": "Broncos",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1973,
+    "PLAYER": "Riley Odoms",
+    "RT": 86,
+    "TEAM": "Broncos",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1973,
+    "PLAYER": "Gene Washington",
+    "RT": 85,
+    "TEAM": "Broncos",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1973,
+    "PLAYER": "Floyd Little",
+    "RT": 83,
+    "TEAM": "Broncos",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2023,
+    "PLAYER": "Russell Wilson",
+    "RT": 81,
+    "TEAM": "Broncos",
+    "ERA": "20s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1980,
+    "PLAYER": "Riley Odoms",
+    "RT": 81,
+    "TEAM": "Broncos",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1960,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Broncos",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1975,
+    "PLAYER": "OJ Simpson",
+    "RT": 97,
+    "TEAM": "Bills",
+    "ERA": "70s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2023,
+    "PLAYER": "Josh Allen",
+    "RT": 95,
+    "TEAM": "Bills",
+    "ERA": "20s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1991,
+    "PLAYER": "Thurman Thomas",
+    "RT": 95,
+    "TEAM": "Bills",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1999,
+    "PLAYER": "Bills",
+    "RT": 93,
+    "TEAM": "Bills",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1999,
+    "PLAYER": "Bills",
+    "RT": 93,
+    "TEAM": "Bills",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1989,
+    "PLAYER": "Thurman Thomas",
+    "RT": 91,
+    "TEAM": "Bills",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1988,
+    "PLAYER": "Bills",
+    "RT": 91,
+    "TEAM": "Bills",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1980,
+    "PLAYER": "Bills",
+    "RT": 88,
+    "TEAM": "Bills",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2020,
+    "PLAYER": "Stefon Diggs",
+    "RT": 87,
+    "TEAM": "Bills",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1989,
+    "PLAYER": "Andre Reed",
+    "RT": 87,
+    "TEAM": "Bills",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1991,
+    "PLAYER": "Andre Reed",
+    "RT": 87,
+    "TEAM": "Bills",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1991,
+    "PLAYER": "Jim Kelly",
+    "RT": 87,
+    "TEAM": "Bills",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2009,
+    "PLAYER": "Terrell Owens",
+    "RT": 86,
+    "TEAM": "Bills",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2016,
+    "PLAYER": "LeSean McCoy",
+    "RT": 86,
+    "TEAM": "Bills",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2019,
+    "PLAYER": "Josh Allen",
+    "RT": 86,
+    "TEAM": "Bills",
+    "ERA": "10s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2002,
+    "PLAYER": "Eric Moulds",
+    "RT": 84,
+    "TEAM": "Bills",
+    "ERA": "00s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2021,
+    "PLAYER": "Bills",
+    "RT": 84,
+    "TEAM": "Bills",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1986,
+    "PLAYER": "Jim Kelly",
+    "RT": 84,
+    "TEAM": "Bills",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1998,
+    "PLAYER": "Eric Moulds",
+    "RT": 82,
+    "TEAM": "Bills",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1960,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Bills",
+    "ERA": "60s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1974,
+    "PLAYER": "Ken Anderson",
+    "RT": 94,
+    "TEAM": "Bengals",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2024,
+    "PLAYER": "Ja'Marr Chase",
+    "RT": 92,
+    "TEAM": "Bengals",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1981,
+    "PLAYER": "Ken Anderson",
+    "RT": 92,
+    "TEAM": "Bengals",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Chad Johnson",
+    "RT": 89,
+    "TEAM": "Bengals",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2005,
+    "PLAYER": "Chad Johnson",
+    "RT": 89,
+    "TEAM": "Bengals",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1973,
+    "PLAYER": "Isaac Curtis",
+    "RT": 89,
+    "TEAM": "Bengals",
+    "ERA": "70s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1989,
+    "PLAYER": "Rodney Holman",
+    "RT": 89,
+    "TEAM": "Bengals",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2005,
+    "PLAYER": "Carson Palmer",
+    "RT": 86,
+    "TEAM": "Bengals",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2005,
+    "PLAYER": "Carson Palmer",
+    "RT": 86,
+    "TEAM": "Bengals",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1996,
+    "PLAYER": "Carl Pickens",
+    "RT": 85,
+    "TEAM": "Bengals",
+    "ERA": "90s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1990,
+    "PLAYER": "Rodney Holman",
+    "RT": 85,
+    "TEAM": "Bengals",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1982,
+    "PLAYER": "Cris Collinsworth",
+    "RT": 84,
+    "TEAM": "Bengals",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2021,
+    "PLAYER": "Joe Mixon",
+    "RT": 81,
+    "TEAM": "Bengals",
+    "ERA": "20s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1990,
+    "PLAYER": "Boomer Esiason",
+    "RT": 81,
+    "TEAM": "Bengals",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2024,
+    "PLAYER": "Joe Burrow",
+    "RT": 80,
+    "TEAM": "Bengals",
+    "ERA": "20s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1960,
+    "PLAYER": "RE-SPIN",
+    "RT": 80,
+    "TEAM": "Bengals",
+    "ERA": "60s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1986,
+    "PLAYER": "James Brooks",
+    "RT": 80,
+    "TEAM": "Bengals",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WF",
+    "YEAR": 1987,
+    "PLAYER": "Jerry Rice",
+    "RT": 99,
+    "TEAM": "49ers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1998,
+    "PLAYER": "Steve Young",
+    "RT": 99,
+    "TEAM": "49ers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1993,
+    "PLAYER": "Jerry Rice",
+    "RT": 99,
+    "TEAM": "49ers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2023,
+    "PLAYER": "Christian McCaffery",
+    "RT": 97,
+    "TEAM": "49ers",
+    "ERA": "20s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1972,
+    "PLAYER": "Gene Washington",
+    "RT": 96,
+    "TEAM": "49ers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 1982,
+    "PLAYER": "Dwight Clark",
+    "RT": 94,
+    "TEAM": "49ers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2001,
+    "PLAYER": "Terrell Owens",
+    "RT": 93,
+    "TEAM": "49ers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1982,
+    "PLAYER": "Joe Montana",
+    "RT": 93,
+    "TEAM": "49ers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 2011,
+    "PLAYER": "49ers",
+    "RT": 91,
+    "TEAM": "49ers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1986,
+    "PLAYER": "Steve Young",
+    "RT": 90,
+    "TEAM": "49ers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1987,
+    "PLAYER": "Steve Young",
+    "RT": 88,
+    "TEAM": "49ers",
+    "ERA": "80s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1990,
+    "PLAYER": "Brent Jones",
+    "RT": 88,
+    "TEAM": "49ers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 1990,
+    "PLAYER": "Joe Montana",
+    "RT": 88,
+    "TEAM": "49ers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "QB",
+    "YEAR": 2000,
+    "PLAYER": "Jeff Garcia",
+    "RT": 86,
+    "TEAM": "49ers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2006,
+    "PLAYER": "Frank Gore",
+    "RT": 85,
+    "TEAM": "49ers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2009,
+    "PLAYER": "Vernon Davis",
+    "RT": 85,
+    "TEAM": "49ers",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2013,
+    "PLAYER": "Anquan Boldin",
+    "RT": 85,
+    "TEAM": "49ers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2013,
+    "PLAYER": "Vernon Davis",
+    "RT": 84,
+    "TEAM": "49ers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 2018,
+    "PLAYER": "George Kittle",
+    "RT": 84,
+    "TEAM": "49ers",
+    "ERA": "10s"
+  },
+  {
+    "POS": "TE",
+    "YEAR": 1972,
+    "PLAYER": "Ted Kwalick",
+    "RT": 84,
+    "TEAM": "49ers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1978,
+    "PLAYER": "OJ Simpson",
+    "RT": 83,
+    "TEAM": "49ers",
+    "ERA": "70s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1994,
+    "PLAYER": "Ricky Watters",
+    "RT": 83,
+    "TEAM": "49ers",
+    "ERA": "90s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1963,
+    "PLAYER": "Bears",
+    "RT": 99,
+    "TEAM": "Bears",
+    "ERA": "60s"
+  },
+  {
+    "POS": "DEF",
+    "YEAR": 1985,
+    "PLAYER": "Bears",
+    "RT": 98,
+    "TEAM": "Bears",
+    "ERA": "80s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1997,
+    "PLAYER": "Walter Payton",
+    "RT": 96,
+    "TEAM": "Bears",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1967,
+    "PLAYER": "Gale Sayers",
+    "RT": 90,
+    "TEAM": "Bears",
+    "ERA": "60s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2012,
+    "PLAYER": "Brandon Marshall",
+    "RT": 89,
+    "TEAM": "Bears",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2014,
+    "PLAYER": "Matt Forte",
+    "RT": 86,
+    "TEAM": "Bears",
+    "ERA": "10s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 1990,
+    "PLAYER": "Neal Anderson",
+    "RT": 84,
+    "TEAM": "Bears",
+    "ERA": "90s"
+  },
+  {
+    "POS": "RB",
+    "YEAR": 2008,
+    "PLAYER": "Matt Forte",
+    "RT": 82,
+    "TEAM": "Bears",
+    "ERA": "00s"
+  },
+  {
+    "POS": "WR",
+    "YEAR": 2019,
+    "PLAYER": "Allen Robinson",
+    "RT": 80,
+    "TEAM": "Bears",
+    "ERA": "10s"
+  }
+]

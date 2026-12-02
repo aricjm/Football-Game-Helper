@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1014">
+    <meta name="description" content="A searchable, personal archive of football players and ratings.">
+    <title>Gridiron Index</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Gridiron Index home">
+          <span class="wordmark-mark" aria-hidden="true">G</span>
+          <span>GRIDIRON<span class="wordmark-muted"> / INDEX</span></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="local-status"><span class="status-dot"></span><span id="save-status">Saved on this device</span></span>
+          <button class="button button-quiet" id="open-cloud" type="button">Cloud sync</button>
+          <button class="button button-primary" id="add-player" type="button"><span aria-hidden="true">+</span> Add player</button>
+        </div>
+      </header>
+
+      <section class="intro">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE PLAYER DATABASE</p>
+          <h1>Every era.<br><span>Every great.</span></h1>
+          <p class="intro-copy">A personal archive of the players, teams, and ratings that define the game.</p>
+        </div>
+        <div class="intro-mark" aria-hidden="true">
+          <span class="mark-circle mark-circle-one"></span>
+          <span class="mark-circle mark-circle-two"></span>
+          <span class="mark-cross">+</span>
+          <span class="mark-label">EST. 1960</span>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="Player totals">
+        <div class="stat-card">
+          <span class="stat-label">PLAYERS IN VIEW</span>
+          <strong id="visible-count">—</strong>
+          <span class="stat-foot" id="total-count">of — total players</span>
+        </div>
+        <div class="stat-card stat-card-accent">
+          <span class="stat-label">TOP RATING</span>
+          <strong id="top-rating">—</strong>
+          <span class="stat-foot" id="top-player">—</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">TEAMS REPRESENTED</span>
+          <strong id="team-count">—</strong>
+          <span class="stat-foot">in your collection</span>
+        </div>
+      </section>
+
+      <section class="filter-panel" aria-label="Player filters">
+        <div class="filter-heading">
+          <div>
+            <p class="section-kicker">REFINE YOUR SEARCH</p>
+            <h2>Find your player</h2>
+          </div>
+          <button class="text-button" id="clear-filters" type="button">Clear filters <span aria-hidden="true">↗</span></button>
+        </div>
+
+        <div class="filter-grid">
+          <div class="filter-group position-group">
+            <span class="filter-label">POSITION</span>
+            <div class="choice-list" id="position-filters"></div>
+          </div>
+          <div class="filter-group era-group">
+            <span class="filter-label">ERA</span>
+            <div class="choice-list" id="era-filters"></div>
+          </div>
+          <div class="filter-group team-group">
+            <label class="filter-label" for="team-filter">TEAM <span class="filter-hint">TYPE TO JUMP</span></label>
+            <div class="team-input-wrap">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="team-filter" type="search" list="team-options" placeholder="All teams" autocomplete="off">
+              <datalist id="team-options"></datalist>
+              <button class="team-clear" id="clear-team" type="button" aria-label="Clear team filter" hidden>×</button>
+            </div>
+          </div>
+          <div class="filter-group search-group">
+            <label class="filter-label" for="player-search">SEARCH</label>
+            <div class="team-input-wrap">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="player-search" type="search" placeholder="Name, team, year..." autocomplete="off">
+              <kbd>/</kbd>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="roster-section" aria-label="Player list">
+        <div class="roster-heading">
+          <div class="roster-title">
+            <span class="roster-indicator"></span>
+            <h2>PLAYER ROSTER</h2>
+            <span class="roster-count" id="roster-count">— RECORDS</span>
+          </div>
+          <div class="roster-tools">
+            <button class="button button-quiet button-small" id="export-data" type="button">Export JSON</button>
+            <button class="button button-quiet button-small" id="import-data" type="button">Import JSON</button>
+            <input id="import-file" type="file" accept="application/json,.json" hidden>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" class="sortable" data-sort="POS">POS <span class="sort-mark"></span></th>
+                <th scope="col" class="sortable" data-sort="YEAR">YEAR <span class="sort-mark"></span></th>
+                <th scope="col" class="sortable player-column" data-sort="PLAYER">PLAYER <span class="sort-mark"></span></th>
+                <th scope="col" class="sortable rating-column" data-sort="RT">RT <span class="sort-mark"></span></th>
+                <th scope="col" class="sortable" data-sort="TEAM">TEAM <span class="sort-mark"></span></th>
+                <th scope="col" class="sortable" data-sort="ERA">ERA <span class="sort-mark"></span></th>
+                <th scope="col" class="actions-column"><span class="sr-only">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody id="players-table"></tbody>
+          </table>
+        </div>
+        <p class="table-footnote"><span class="footnote-star">✳</span> Click a column heading to change the sort order.</p>
+      </section>
+
+      <footer class="page-footer">
+        <span>GRIDIRON INDEX <span class="footer-divider">/</span> YOUR GAME, YOUR ARCHIVE</span>
+        <span>LOCAL-FIRST <span class="footer-divider">·</span> CLOUD OPTIONAL</span>
+      </footer>
+    </main>
+
+    <dialog id="player-dialog" class="modal">
+      <form id="player-form" class="modal-card">
+        <div class="modal-heading">
+          <div>
+            <p class="section-kicker">ROSTER MANAGEMENT</p>
+            <h2>Add a player</h2>
+          </div>
+          <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button>
+        </div>
+        <div class="form-grid">
+          <label>Position
+            <select name="POS" required></select>
+          </label>
+          <label>Year
+            <input name="YEAR" type="number" min="1900" max="2099" required>
+          </label>
+          <label class="form-wide">Player
+            <input name="PLAYER" type="text" maxlength="80" placeholder="Player name" required>
+          </label>
+          <label>Rating
+            <input name="RT" type="number" min="0" max="100" required>
+          </label>
+          <label>Era
+            <select name="ERA" required></select>
+          </label>
+          <label class="form-wide">Team
+            <input name="TEAM" type="text" maxlength="50" placeholder="Team name" required>
+          </label>
+        </div>
+        <div class="modal-actions">
+          <button class="button button-quiet" type="button" data-close-dialog>Cancel</button>
+          <button class="button button-primary" type="submit">Add to roster <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="cloud-dialog" class="modal">
+      <form id="cloud-form" class="modal-card cloud-card">
+        <div class="modal-heading">
+          <div>
+            <p class="section-kicker">OPTIONAL CROSS-DEVICE SYNC</p>
+            <h2>Connect your cloud</h2>
+          </div>
+          <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button>
+        </div>
+        <p class="modal-copy">Connect to your secured sync Worker. Your JSONBin master key stays on the server and is never placed in this site.</p>
+        <label>Worker URL
+          <input id="worker-url" type="url" placeholder="https://your-worker.example.workers.dev" required>
+        </label>
+        <label>Sync passcode
+          <input id="sync-token" type="password" autocomplete="current-password" placeholder="Enter the passcode configured on your Worker" required>
+        </label>
+        <p class="cloud-note">The passcode is kept only for this browser tab. Use Upload to save this device's data, or Download to replace it with the cloud copy.</p>
+        <div class="cloud-feedback" id="cloud-feedback" role="status" aria-live="polite"></div>
+        <div class="modal-actions modal-actions-split">
+          <button class="button button-quiet" type="button" id="download-cloud">Download cloud data</button>
+          <button class="button button-primary" type="button" id="upload-cloud">Upload this device <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
