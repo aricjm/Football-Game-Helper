@@ -236,9 +236,13 @@ function renderFilters() {
   const teams = [...new Set(state.players.map((player) => player.TEAM))]
     .sort((a, b) => a.localeCompare(b));
   teams.forEach((team) => addTeamChoice(elements.teams, team));
-  document.querySelector("#select-all-teams").disabled = !state.syncReady ||
-    (teams.length > 0 && teams.every((team) => state.teams.has(team)));
-  document.querySelector("#clear-all-teams").disabled = !state.syncReady || state.teams.size === 0;
+  const selectAllTeamsButton = document.querySelector("#select-all-teams");
+  const clearAllTeamsButton = document.querySelector("#clear-all-teams");
+  if (selectAllTeamsButton) {
+    selectAllTeamsButton.disabled = !state.syncReady ||
+      (teams.length > 0 && teams.every((team) => state.teams.has(team)));
+  }
+  if (clearAllTeamsButton) clearAllTeamsButton.disabled = !state.syncReady || state.teams.size === 0;
 }
 
 function setTeamSelection(selected) {
@@ -648,8 +652,10 @@ document.querySelectorAll("[data-close-dialog]").forEach((button) => {
 });
 
 document.querySelector("#clear-filters").addEventListener("click", clearFilters);
-document.querySelector("#select-all-teams").addEventListener("click", () => setTeamSelection(true));
-document.querySelector("#clear-all-teams").addEventListener("click", () => setTeamSelection(false));
+const selectAllTeamsButton = document.querySelector("#select-all-teams");
+const clearAllTeamsButton = document.querySelector("#clear-all-teams");
+if (selectAllTeamsButton) selectAllTeamsButton.addEventListener("click", () => setTeamSelection(true));
+if (clearAllTeamsButton) clearAllTeamsButton.addEventListener("click", () => setTeamSelection(false));
 const exportButton = document.querySelector("#export-data");
 const importButton = document.querySelector("#import-data");
 const importFile = document.querySelector("#import-file");
