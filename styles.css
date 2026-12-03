@@ -184,7 +184,7 @@ h1 span { color: var(--green); }
   grid-template-columns: 1fr 1fr;
   grid-template-areas:
     "position era"
-    "teams teams teams";
+    "teams teams";
   gap: 18px;
   margin-top: 21px;
 }

@@ -565,9 +565,9 @@ document.querySelector("#add-player").addEventListener("click", () => {
   setFormOptions();
   elements.jsonResults.replaceChildren();
   elements.jsonResults.hidden = true;
-  setEntryMode("manual");
+  setEntryMode("json");
   elements.playerDialog.showModal();
-  elements.playerForm.elements.PLAYER.focus();
+  elements.jsonInput.focus();
 });
 
 elements.playerForm.addEventListener("submit", (event) => {
