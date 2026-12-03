@@ -42,7 +42,7 @@ const TEAM_LOGOS = {
 const state = {
   players: [],
   positions: new Set(POSITIONS),
-  eras: new Set(ERAS),
+  eras: new Set(),
   teams: new Set(),
   sortBy: "RT",
   sortDirection: -1,
@@ -209,8 +209,8 @@ function currentPlayers() {
     .map((player, index) => ({ player, index }))
     .filter(({ player }) =>
       state.positions.has(player.POS) &&
-      state.eras.has(player.ERA) &&
-      state.teams.has(player.TEAM)
+      (!state.eras.size || state.eras.has(player.ERA)) &&
+      (!state.teams.size || state.teams.has(player.TEAM))
     )
     .sort((a, b) => {
       const left = a.player[state.sortBy];
@@ -430,7 +430,6 @@ async function loadPlayers() {
     savePlayers({ sync: false });
   }
   state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
-  state.teams = new Set(state.players.map((player) => player.TEAM));
   renderFilters();
   setFormOptions();
   render();
@@ -439,7 +438,6 @@ async function loadPlayers() {
     const players = await fetchCloudPlayers();
     state.players = players;
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
-    state.teams = new Set(state.players.map((player) => player.TEAM));
     savePlayers({ sync: false });
     state.syncReady = true;
     renderFilters();
@@ -474,7 +472,6 @@ async function refreshCloudPlayers() {
     if (versionAtStart !== state.syncVersion || syncDirty || syncInFlight) return;
     state.players = players;
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
-    state.teams = new Set(state.players.map((player) => player.TEAM));
     savePlayers({ sync: false });
     renderFilters();
     setFormOptions();
@@ -571,7 +568,8 @@ document.querySelector("#import-file").addEventListener("change", async (event) 
     state.players = players;
     savePlayers();
     state.positions = new Set([...POSITIONS, ...state.players.map((player) => player.POS)]);
-    state.teams = new Set(state.players.map((player) => player.TEAM));
+    state.eras = new Set();
+    state.teams = new Set();
     renderFilters();
     setFormOptions();
     render();
