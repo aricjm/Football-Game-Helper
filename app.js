@@ -65,6 +65,11 @@ const elements = {
   toast: document.querySelector("#toast"),
   playerDialog: document.querySelector("#player-dialog"),
   playerForm: document.querySelector("#player-form"),
+  manualEntryPanel: document.querySelector("#manual-entry-panel"),
+  jsonEntryPanel: document.querySelector("#json-entry-panel"),
+  jsonInput: document.querySelector("#player-json"),
+  jsonResults: document.querySelector("#json-results"),
+  submitPlayer: document.querySelector("#submit-player"),
 };
 
 let toastTimer;
@@ -123,6 +128,44 @@ function notify(message) {
   elements.toast.classList.add("visible");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => elements.toast.classList.remove("visible"), 2600);
+}
+
+function setEntryMode(mode) {
+  const isJson = mode === "json";
+  elements.manualEntryPanel.hidden = isJson;
+  elements.manualEntryPanel.disabled = isJson;
+  elements.jsonEntryPanel.hidden = !isJson;
+  elements.jsonInput.required = isJson;
+  document.querySelector("#manual-entry-mode").setAttribute("aria-pressed", String(!isJson));
+  document.querySelector("#json-entry-mode").setAttribute("aria-pressed", String(isJson));
+  document.querySelector("#manual-entry-mode").classList.toggle("is-active", !isJson);
+  document.querySelector("#json-entry-mode").classList.toggle("is-active", isJson);
+  elements.submitPlayer.firstChild.textContent = isJson ? "Submit JSON " : "Add to roster ";
+}
+
+function renderJsonResults(results, error = "") {
+  elements.jsonResults.replaceChildren();
+  elements.jsonResults.hidden = false;
+  if (error) {
+    const message = document.createElement("p");
+    message.className = "json-result-error";
+    message.textContent = error;
+    elements.jsonResults.append(message);
+    return;
+  }
+  const list = document.createElement("ul");
+  results.forEach(({ player, status }) => {
+    const item = document.createElement("li");
+    item.className = `json-result json-result-${status.toLowerCase()}`;
+    item.textContent = `${status}: ${player.PLAYER} (${player.YEAR})`;
+    list.append(item);
+  });
+  elements.jsonResults.append(list);
+}
+
+function samePlayerNameAndYear(first, second) {
+  return Number(first.YEAR) === Number(second.YEAR) &&
+    first.PLAYER.trim().toLocaleLowerCase() === second.PLAYER.trim().toLocaleLowerCase();
 }
 
 function addChoice(container, value, selectedSet, onChange, label = value) {
@@ -520,6 +563,9 @@ async function syncPlayersToCloud() {
 document.querySelector("#add-player").addEventListener("click", () => {
   elements.playerForm.reset();
   setFormOptions();
+  elements.jsonResults.replaceChildren();
+  elements.jsonResults.hidden = true;
+  setEntryMode("manual");
   elements.playerDialog.showModal();
   elements.playerForm.elements.PLAYER.focus();
 });
@@ -527,6 +573,41 @@ document.querySelector("#add-player").addEventListener("click", () => {
 elements.playerForm.addEventListener("submit", (event) => {
   event.preventDefault();
   if (!state.syncReady) return;
+  if (!elements.jsonEntryPanel.hidden) {
+    let players;
+    try {
+      const parsed = JSON.parse(elements.jsonInput.value);
+      players = validateImportedPlayers(Array.isArray(parsed) ? parsed : [parsed]);
+      if (players.length === 0) throw new Error("Enter at least one player object.");
+    } catch (error) {
+      renderJsonResults([], error.message);
+      return;
+    }
+
+    const results = [];
+    players.forEach((player) => {
+      if (state.players.some((existing) => samePlayerNameAndYear(existing, player))) {
+        results.push({ player, status: "Duplicate" });
+        return;
+      }
+      state.players.push(player);
+      state.positions.add(player.POS);
+      state.eras.add(player.ERA);
+      state.teams.add(player.TEAM);
+      results.push({ player, status: "Added" });
+    });
+
+    if (results.some(({ status }) => status === "Added")) {
+      savePlayers();
+      renderFilters();
+      setFormOptions();
+      setEntryMode("json");
+      render();
+    }
+    renderJsonResults(results);
+    return;
+  }
+
   const form = new FormData(elements.playerForm);
   const player = {
     POS: String(form.get("POS")),
@@ -536,7 +617,16 @@ elements.playerForm.addEventListener("submit", (event) => {
     TEAM: String(form.get("TEAM")).trim(),
     ERA: String(form.get("ERA")),
   };
-  if (!validateImportedPlayers([player])) return;
+  try {
+    validateImportedPlayers([player]);
+  } catch (error) {
+    notify(error.message);
+    return;
+  }
+  if (state.players.some((existing) => samePlayerNameAndYear(existing, player))) {
+    notify(`${player.PLAYER} (${player.YEAR}) is already added`);
+    return;
+  }
   state.players.push(player);
   savePlayers();
   state.positions.add(player.POS);
@@ -548,6 +638,9 @@ elements.playerForm.addEventListener("submit", (event) => {
   elements.playerDialog.close();
   notify(`${player.PLAYER} added to the roster`);
 });
+
+document.querySelector("#manual-entry-mode").addEventListener("click", () => setEntryMode("manual"));
+document.querySelector("#json-entry-mode").addEventListener("click", () => setEntryMode("json"));
 
 document.querySelectorAll("[data-close-dialog]").forEach((button) => {
   button.addEventListener("click", () => button.closest("dialog").close());

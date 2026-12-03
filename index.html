@@ -137,35 +137,47 @@
           </div>
           <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button>
         </div>
-        <div class="form-grid">
-          <fieldset class="radio-fieldset">
-            <legend>Position</legend>
-            <div class="radio-choice-list position-radio-list" id="position-radio-options"></div>
+        <div class="entry-mode-toggle" role="group" aria-label="Player entry method">
+          <button class="entry-mode-button is-active" id="manual-entry-mode" type="button" aria-pressed="true">Manually</button>
+          <button class="entry-mode-button" id="json-entry-mode" type="button" aria-pressed="false">Via JSON</button>
+        </div>
+        <fieldset class="entry-panel manual-entry-panel" id="manual-entry-panel">
+          <div class="form-grid">
+            <fieldset class="radio-fieldset">
+              <legend>Position</legend>
+              <div class="radio-choice-list position-radio-list" id="position-radio-options"></div>
+            </fieldset>
+            <fieldset class="radio-fieldset">
+              <legend>Era</legend>
+              <div class="radio-choice-list era-radio-list" id="era-radio-options"></div>
+            </fieldset>
+            <fieldset class="radio-fieldset form-wide">
+              <legend>Year</legend>
+              <div class="radio-choice-list year-radio-list" id="year-radio-options"></div>
+              <p class="year-hint" id="year-radio-hint">Choose an era to see its years.</p>
+            </fieldset>
+            <label class="form-wide player-name-field">Player
+              <input name="PLAYER" type="text" maxlength="80" placeholder="Player name" required>
+            </label>
+            <fieldset class="radio-fieldset form-wide">
+              <legend>Rating</legend>
+              <div class="radio-choice-list rating-radio-list" id="rating-radio-options"></div>
+            </fieldset>
+            <fieldset class="radio-fieldset form-wide">
+              <legend>Team</legend>
+              <div class="radio-choice-list team-radio-list" id="team-radio-options"></div>
+            </fieldset>
           </fieldset>
-          <fieldset class="radio-fieldset">
-            <legend>Era</legend>
-            <div class="radio-choice-list era-radio-list" id="era-radio-options"></div>
-          </fieldset>
-          <fieldset class="radio-fieldset form-wide">
-            <legend>Year</legend>
-            <div class="radio-choice-list year-radio-list" id="year-radio-options"></div>
-            <p class="year-hint" id="year-radio-hint">Choose an era to see its years.</p>
-          </fieldset>
-          <label class="form-wide player-name-field">Player
-            <input name="PLAYER" type="text" maxlength="80" placeholder="Player name" required>
-          </label>
-          <fieldset class="radio-fieldset form-wide">
-            <legend>Rating</legend>
-            <div class="radio-choice-list rating-radio-list" id="rating-radio-options"></div>
-          </fieldset>
-          <fieldset class="radio-fieldset form-wide">
-            <legend>Team</legend>
-            <div class="radio-choice-list team-radio-list" id="team-radio-options"></div>
-          </fieldset>
+        </div>
+        <div class="entry-panel json-entry-panel" id="json-entry-panel" hidden>
+          <label for="player-json">Player JSON</label>
+          <p class="json-entry-hint">Paste one player object or an array of player objects. Each player needs POS, YEAR, PLAYER, RT, TEAM, and ERA.</p>
+          <textarea id="player-json" name="player-json" rows="12" spellcheck="false" placeholder='{"POS":"QB","YEAR":2024,"PLAYER":"Player Name","RT":90,"TEAM":"Chiefs","ERA":"20s"}'></textarea>
+          <div class="json-results" id="json-results" role="status" aria-live="polite" hidden></div>
         </div>
         <div class="modal-actions">
           <button class="button button-quiet" type="button" data-close-dialog>Cancel</button>
-          <button class="button button-primary" type="submit">Add to roster <span aria-hidden="true">↗</span></button>
+          <button class="button button-primary" id="submit-player" type="submit">Add to roster <span aria-hidden="true">↗</span></button>
         </div>
       </form>
     </dialog>
