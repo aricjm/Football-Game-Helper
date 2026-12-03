@@ -349,7 +349,8 @@ function render() {
   renderTable(visiblePlayers);
   renderStats(visiblePlayers);
   document.querySelector("#add-player").disabled = !state.syncReady;
-  document.querySelector("#import-data").disabled = !state.syncReady;
+  const importButton = document.querySelector("#import-data");
+  if (importButton) importButton.disabled = !state.syncReady;
 }
 
 function clearFilters() {
@@ -649,9 +650,13 @@ document.querySelectorAll("[data-close-dialog]").forEach((button) => {
 document.querySelector("#clear-filters").addEventListener("click", clearFilters);
 document.querySelector("#select-all-teams").addEventListener("click", () => setTeamSelection(true));
 document.querySelector("#clear-all-teams").addEventListener("click", () => setTeamSelection(false));
-document.querySelector("#export-data").addEventListener("click", exportPlayers);
-document.querySelector("#import-data").addEventListener("click", () => document.querySelector("#import-file").click());
-document.querySelector("#import-file").addEventListener("change", async (event) => {
+const exportButton = document.querySelector("#export-data");
+const importButton = document.querySelector("#import-data");
+const importFile = document.querySelector("#import-file");
+
+if (exportButton) exportButton.addEventListener("click", exportPlayers);
+if (importButton && importFile) importButton.addEventListener("click", () => importFile.click());
+if (importFile) importFile.addEventListener("change", async (event) => {
   const file = event.target.files[0];
   if (!file) return;
   try {
